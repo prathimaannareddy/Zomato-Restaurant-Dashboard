@@ -1,0 +1,1201 @@
+name,city,area,cuisine,restaurant_type,avg_cost_for_two,rating,votes,online_order,book_table
+Masala Bites,Delhi,Vasant Kunj,North Indian,Food Truck,400,4.0,415,True,True
+Green Cafe,Jaipur,Mansarovar,South Indian,Bar,150,3.6,293,True,True
+City Cafe,Surat,Athwa,North Indian,Fine Dining,1500,3.6,37,False,False
+Urban Grill,Surat,Vesu,Fast Food,Casual Dining,300,3.6,623,False,False
+Urban House,Hyderabad,Madhapur,Biryani,Quick Bites,200,4.6,26,True,True
+Royal Hub,Chennai,Velachery,North Indian,Delivery Only,1000,4.2,1071,True,False
+Green Grill,Surat,Adajan,Biryani,Fine Dining,200,3.4,80,True,False
+Urban Diner,Hyderabad,Hitech City,South Indian,Bar,500,4.0,80,True,False
+Classic Palace,Pune,Baner,Italian,Food Truck,1500,3.8,189,False,True
+Golden Palace,Jaipur,Jagatpura,Cafe,Fine Dining,300,2.6,123,True,False
+Urban Corner,Jaipur,Vaishali Nagar,Italian,Bakery,150,3.1,123,True,True
+City Palace,Delhi,Karol Bagh,Italian,Bakery,400,3.9,156,False,False
+Star Grill,Bangalore,Jayanagar,Fast Food,Cafe,400,4.6,86,False,False
+Star Express,Surat,Adajan,Pizza,Bar,600,3.6,236,True,True
+City Garden,Mumbai,Bandra,South Indian,Cafe,1500,3.4,300,True,False
+The Palace,Kolkata,Behala,Pizza,Delivery Only,1000,3.8,76,True,False
+Golden Corner,Delhi,Hauz Khas,Bakery,Food Truck,1500,3.3,365,True,True
+Royal Palace,Ahmedabad,Navrangpura,North Indian,Food Truck,1000,3.5,194,True,False
+Star Hub,Jaipur,MI Road,Continental,Fine Dining,300,3.7,30,True,True
+Golden Cafe,Surat,Adajan,Biryani,Delivery Only,150,3.1,740,True,False
+Royal Hub,Hyderabad,Jubilee Hills,Continental,Quick Bites,200,4.2,132,False,False
+Star Garden,Bangalore,HSR Layout,Bakery,Delivery Only,1000,3.0,240,True,False
+Desi House,Hyderabad,Gachibowli,Thai,Fine Dining,500,2.9,1067,True,False
+Urban Kitchen,Jaipur,Mansarovar,Mughlai,Quick Bites,400,3.8,467,True,True
+Desi Kitchen,Jaipur,C-Scheme,Italian,Fine Dining,150,4.1,47,True,False
+Golden Palace,Delhi,Karol Bagh,North Indian,Bakery,200,3.8,85,False,True
+Green Express,Hyderabad,Gachibowli,Thai,Cafe,1200,3.6,167,False,False
+City Corner,Hyderabad,Gachibowli,South Indian,Quick Bites,1500,3.5,114,True,False
+Urban Bites,Mumbai,Andheri,Bakery,Quick Bites,150,3.4,118,True,False
+Golden Express,Hyderabad,Jubilee Hills,Italian,Delivery Only,300,4.3,254,True,True
+The Bites,Delhi,Hauz Khas,Mughlai,Quick Bites,150,3.9,43,False,False
+The Diner,Bangalore,HSR Layout,Pizza,Delivery Only,800,3.5,1320,True,False
+Masala Point,Mumbai,Powai,Pizza,Food Truck,800,3.3,21,True,False
+Classic Point,Ahmedabad,Bodakdev,Chinese,Fine Dining,500,4.1,526,True,True
+Fresh Hub,Mumbai,Powai,Cafe,Bakery,150,4.3,462,True,False
+Royal Palace,Bangalore,Indiranagar,North Indian,Quick Bites,300,4.3,43,True,False
+Classic Bites,Kolkata,Ballygunge,South Indian,Fine Dining,1200,3.2,616,False,True
+Masala House,Surat,Vesu,Continental,Bakery,500,3.5,312,True,False
+Fresh House,Chennai,Anna Nagar,Pizza,Cafe,1500,3.4,131,False,False
+Star Grill,Mumbai,Andheri,Mughlai,Quick Bites,200,3.6,137,False,True
+Fresh Hub,Pune,Hinjewadi,South Indian,Fine Dining,600,4.2,674,True,True
+Desi Bites,Chennai,T Nagar,Continental,Casual Dining,1500,4.5,211,False,False
+Golden Garden,Chennai,T Nagar,South Indian,Quick Bites,1000,3.9,449,True,False
+The Bites,Pune,Hinjewadi,Italian,Food Truck,1000,3.3,267,True,False
+Desi Grill,Kolkata,Salt Lake,Fast Food,Casual Dining,150,3.7,241,True,True
+Royal Point,Ahmedabad,Prahlad Nagar,Thai,Bar,1000,4.6,187,True,True
+City Diner,Jaipur,MI Road,North Indian,Bakery,1200,3.8,133,False,True
+Green Palace,Chennai,Anna Nagar,Biryani,Casual Dining,600,3.5,233,True,False
+Green Diner,Pune,Baner,Thai,Bar,1200,3.6,178,False,True
+Masala Cafe,Kolkata,New Town,North Indian,Cafe,600,3.9,442,True,False
+Green Cafe,Bangalore,HSR Layout,Cafe,Quick Bites,700,3.2,816,True,False
+Green Corner,Pune,Aundh,Fast Food,Fine Dining,400,3.4,515,True,False
+City Palace,Chennai,Nungambakkam,South Indian,Food Truck,600,4.2,508,False,False
+Golden Kitchen,Pune,Koregaon Park,North Indian,Quick Bites,500,3.9,81,True,False
+Star Bites,Surat,Athwa,Pizza,Bakery,600,3.8,514,True,False
+The Hub,Surat,Citylight,Italian,Food Truck,150,4.3,699,False,False
+Classic House,Hyderabad,Ameerpet,Biryani,Bar,200,3.3,97,False,False
+City House,Delhi,Karol Bagh,Cafe,Food Truck,1000,3.5,187,True,False
+City Palace,Chennai,Egmore,Thai,Cafe,400,3.9,22,True,False
+Golden Grill,Bangalore,Indiranagar,Continental,Food Truck,700,3.9,234,False,True
+Desi Cafe,Kolkata,Alipore,Continental,Bakery,800,2.9,58,True,False
+Star Palace,Ahmedabad,CG Road,Cafe,Cafe,1500,3.4,143,True,False
+Green Cafe,Surat,Vesu,Biryani,Quick Bites,400,3.6,239,False,False
+Fresh Corner,Mumbai,Worli,North Indian,Fine Dining,800,3.9,384,False,True
+Spice Palace,Surat,Udhna,Italian,Bar,800,3.9,1004,True,True
+Star Express,Mumbai,Bandra,South Indian,Bar,400,3.7,107,True,False
+Desi Hub,Jaipur,Mansarovar,Italian,Quick Bites,800,2.5,120,True,False
+City Hub,Surat,Athwa,Biryani,Delivery Only,1200,3.7,31,False,False
+Desi Grill,Bangalore,JP Nagar,Cafe,Delivery Only,800,3.7,35,True,True
+Masala Grill,Ahmedabad,Prahlad Nagar,Bakery,Fine Dining,500,5.0,117,True,True
+Spice Cafe,Chennai,Adyar,Biryani,Bakery,1000,3.6,66,True,True
+Urban Hub,Bangalore,HSR Layout,Cafe,Fine Dining,200,3.9,221,True,False
+Masala Kitchen,Kolkata,Alipore,North Indian,Fine Dining,700,4.4,101,True,False
+City Hub,Kolkata,Behala,Mughlai,Casual Dining,600,4.2,410,True,False
+City Express,Jaipur,MI Road,Continental,Fine Dining,800,4.5,321,True,False
+Classic Hub,Kolkata,Park Street,Biryani,Bar,300,2.9,250,True,True
+Spice Express,Kolkata,Salt Lake,Continental,Casual Dining,200,3.1,32,False,False
+Urban House,Mumbai,Colaba,Fast Food,Bar,600,3.4,288,True,False
+Masala Hub,Chennai,Anna Nagar,Pizza,Food Truck,200,2.8,330,True,True
+Green Cafe,Pune,Koregaon Park,Italian,Quick Bites,1500,3.7,77,True,True
+Royal Garden,Surat,Vesu,Chinese,Fine Dining,300,3.1,848,True,False
+Classic Point,Ahmedabad,CG Road,Cafe,Food Truck,600,4.6,64,True,False
+Golden Garden,Delhi,Vasant Kunj,Chinese,Food Truck,200,3.2,795,False,True
+Desi Cafe,Kolkata,Park Street,Pizza,Fine Dining,200,3.5,649,False,False
+Star Corner,Chennai,Egmore,Bakery,Quick Bites,1200,4.2,529,True,False
+Royal Corner,Pune,Aundh,South Indian,Bakery,150,3.0,263,True,False
+Star Palace,Ahmedabad,Navrangpura,Cafe,Cafe,700,2.7,49,True,False
+Classic Grill,Surat,Pal,Thai,Delivery Only,800,3.8,702,True,False
+Classic Garden,Hyderabad,Ameerpet,South Indian,Food Truck,800,3.9,144,True,False
+Fresh Cafe,Kolkata,New Town,Biryani,Casual Dining,800,4.2,148,True,True
+Star Kitchen,Chennai,Nungambakkam,Biryani,Food Truck,1200,4.0,674,False,False
+Green Point,Hyderabad,Gachibowli,South Indian,Fine Dining,700,3.9,474,True,False
+City Point,Ahmedabad,Prahlad Nagar,Mughlai,Casual Dining,200,3.3,72,True,True
+Urban Corner,Chennai,Egmore,Bakery,Bakery,800,3.8,706,False,False
+Golden Cafe,Jaipur,MI Road,Biryani,Bakery,800,3.9,21,True,False
+Green Cafe,Hyderabad,Ameerpet,Biryani,Quick Bites,1000,3.3,72,False,True
+Green House,Ahmedabad,Prahlad Nagar,Fast Food,Food Truck,200,4.8,336,True,False
+Star Grill,Chennai,Egmore,North Indian,Cafe,500,4.0,96,True,True
+Golden Express,Bangalore,HSR Layout,Bakery,Delivery Only,200,3.1,138,True,False
+Royal Bites,Ahmedabad,Vastrapur,Biryani,Cafe,150,4.2,431,True,False
+Golden Bites,Ahmedabad,Prahlad Nagar,South Indian,Casual Dining,300,4.3,341,True,False
+Green Hub,Delhi,Karol Bagh,Thai,Bar,1200,3.9,272,False,False
+Classic Garden,Ahmedabad,Satellite,Mughlai,Food Truck,1200,3.6,112,True,False
+Golden Palace,Surat,Adajan,Cafe,Quick Bites,400,3.2,103,False,True
+The Corner,Bangalore,HSR Layout,Italian,Cafe,1000,3.7,687,True,True
+Masala Grill,Surat,Udhna,Mughlai,Food Truck,150,3.9,319,True,False
+Desi Cafe,Ahmedabad,Vastrapur,South Indian,Fine Dining,500,3.7,278,False,False
+Spice Bites,Delhi,Connaught Place,Thai,Fine Dining,1500,4.6,223,True,False
+Masala Grill,Bangalore,Jayanagar,Fast Food,Food Truck,800,4.1,118,True,False
+The Corner,Kolkata,Behala,Fast Food,Delivery Only,800,3.2,27,True,False
+Desi Garden,Pune,Viman Nagar,Continental,Food Truck,150,3.1,866,True,True
+Fresh Hub,Mumbai,Worli,Bakery,Food Truck,1200,4.0,943,True,True
+Fresh Bites,Ahmedabad,Vastrapur,Fast Food,Cafe,1200,3.6,24,True,False
+Spice House,Pune,Kothrud,Pizza,Bakery,600,4.1,810,False,True
+Royal House,Ahmedabad,Navrangpura,Fast Food,Bar,1000,4.0,1014,True,False
+Star Express,Pune,Kothrud,South Indian,Bar,1000,3.7,595,True,False
+Fresh Kitchen,Mumbai,Andheri,Italian,Bakery,1200,3.2,591,True,False
+Fresh Bites,Chennai,Anna Nagar,Thai,Cafe,500,2.8,134,True,False
+Star Corner,Surat,Adajan,Italian,Cafe,500,3.8,845,False,True
+Fresh Point,Hyderabad,Hitech City,South Indian,Delivery Only,200,3.0,377,False,True
+Green Express,Jaipur,Mansarovar,Cafe,Food Truck,700,3.2,306,True,False
+Spice Bites,Bangalore,Whitefield,Pizza,Fine Dining,1200,3.8,1403,False,False
+Golden Garden,Kolkata,Alipore,Biryani,Food Truck,150,3.7,649,True,False
+Urban Hub,Ahmedabad,Bodakdev,Chinese,Delivery Only,1000,3.0,425,True,False
+Classic Corner,Kolkata,Salt Lake,Mughlai,Bakery,400,4.3,153,False,True
+City Palace,Kolkata,Behala,North Indian,Bakery,800,4.3,124,False,False
+Urban Bites,Bangalore,HSR Layout,Mughlai,Casual Dining,300,4.0,625,False,False
+City Palace,Delhi,Hauz Khas,Thai,Delivery Only,150,4.0,753,False,True
+City Palace,Delhi,Connaught Place,Mughlai,Food Truck,600,4.0,500,False,False
+Fresh Hub,Pune,Koregaon Park,Bakery,Bar,600,5.0,334,False,False
+Green Point,Surat,Adajan,South Indian,Fine Dining,1500,4.3,682,False,False
+Golden Kitchen,Kolkata,Park Street,South Indian,Quick Bites,800,4.1,143,True,False
+Spice Cafe,Pune,Viman Nagar,North Indian,Food Truck,600,3.2,279,True,False
+Classic Corner,Kolkata,Alipore,Continental,Cafe,300,3.6,30,True,True
+Golden Express,Hyderabad,Hitech City,Mughlai,Cafe,400,5.0,121,True,False
+Royal Express,Mumbai,Juhu,Mughlai,Food Truck,1500,2.6,288,False,True
+Green Corner,Surat,Athwa,Fast Food,Bar,500,3.4,60,True,False
+Golden Point,Delhi,Lajpat Nagar,Italian,Bar,1200,4.4,241,True,False
+Desi Point,Mumbai,Bandra,Bakery,Bar,500,3.3,312,True,False
+Urban Cafe,Surat,Udhna,Cafe,Delivery Only,500,4.1,46,True,False
+Desi Diner,Hyderabad,Ameerpet,Continental,Food Truck,1500,3.7,253,False,False
+Classic House,Delhi,Vasant Kunj,Bakery,Casual Dining,500,3.3,324,True,True
+Spice Cafe,Bangalore,Indiranagar,South Indian,Food Truck,600,2.5,495,False,False
+Golden Point,Jaipur,Vaishali Nagar,Biryani,Food Truck,300,3.8,114,True,False
+Masala Palace,Delhi,Karol Bagh,Mughlai,Quick Bites,300,3.2,27,True,False
+Star Bites,Jaipur,Malviya Nagar,Biryani,Quick Bites,700,3.6,1006,True,False
+Urban Bites,Pune,Hinjewadi,Bakery,Food Truck,1200,4.0,177,True,False
+Classic Cafe,Hyderabad,Ameerpet,Mughlai,Casual Dining,1200,4.2,77,False,False
+Royal Diner,Delhi,Connaught Place,Bakery,Delivery Only,500,3.4,259,False,False
+Star Diner,Mumbai,Colaba,Fast Food,Delivery Only,200,3.3,396,True,True
+Spice Corner,Ahmedabad,CG Road,Biryani,Bar,1200,2.9,949,False,False
+Urban Cafe,Delhi,Karol Bagh,Mughlai,Bar,500,4.3,421,True,False
+Star Palace,Ahmedabad,Navrangpura,Italian,Bakery,200,5.0,183,False,False
+Royal Palace,Mumbai,Andheri,Pizza,Food Truck,400,4.3,105,True,False
+Classic Cafe,Surat,Adajan,North Indian,Casual Dining,600,4.5,24,True,True
+Classic Kitchen,Jaipur,Vaishali Nagar,Italian,Fine Dining,400,3.3,57,True,True
+The Diner,Bangalore,Koramangala,Chinese,Food Truck,300,4.0,212,True,False
+The Diner,Pune,Hinjewadi,Italian,Bakery,150,4.2,50,True,False
+Urban Hub,Kolkata,Alipore,Thai,Quick Bites,200,1.8,77,True,False
+Desi Hub,Delhi,Lajpat Nagar,Mughlai,Fine Dining,1200,3.1,190,True,False
+City Palace,Ahmedabad,Satellite,Bakery,Casual Dining,150,4.7,322,True,False
+Classic Diner,Ahmedabad,Satellite,Cafe,Delivery Only,200,2.8,33,True,False
+Golden Express,Bangalore,JP Nagar,Fast Food,Bakery,700,4.6,229,False,False
+Star Point,Surat,Vesu,Pizza,Quick Bites,200,2.8,602,False,False
+City Corner,Kolkata,Behala,Mughlai,Fine Dining,700,3.1,41,True,False
+Urban Diner,Delhi,Vasant Kunj,Biryani,Bar,600,4.0,328,False,False
+Royal Point,Ahmedabad,CG Road,South Indian,Quick Bites,200,3.7,865,True,False
+Urban Palace,Pune,Koregaon Park,Chinese,Casual Dining,1200,3.5,277,False,False
+Golden House,Kolkata,Park Street,Biryani,Bar,150,4.7,203,True,False
+Green Bites,Surat,Pal,Thai,Fine Dining,300,3.0,256,False,False
+City Hub,Jaipur,Mansarovar,Biryani,Quick Bites,500,3.6,994,False,True
+Golden Kitchen,Surat,Vesu,Bakery,Casual Dining,1200,4.1,727,False,False
+Spice Diner,Chennai,Nungambakkam,Cafe,Food Truck,600,3.9,42,True,True
+Masala Hub,Kolkata,Salt Lake,South Indian,Cafe,1500,3.3,135,True,True
+Golden Point,Kolkata,New Town,Pizza,Delivery Only,600,3.3,57,True,False
+Classic Kitchen,Surat,Udhna,Continental,Quick Bites,150,4.2,377,True,True
+Classic Express,Delhi,Karol Bagh,Fast Food,Delivery Only,1500,4.2,418,True,False
+Golden Palace,Chennai,Egmore,Italian,Quick Bites,600,3.9,508,True,True
+Classic Kitchen,Surat,Adajan,Mughlai,Food Truck,150,3.2,436,True,False
+Urban Bites,Hyderabad,Banjara Hills,Fast Food,Fine Dining,300,3.4,513,True,False
+Star Point,Ahmedabad,Prahlad Nagar,Cafe,Bar,300,3.7,159,True,False
+The Corner,Jaipur,MI Road,Thai,Bakery,200,3.8,469,True,False
+City Point,Ahmedabad,CG Road,South Indian,Bakery,1200,4.0,606,True,False
+Spice Garden,Kolkata,Ballygunge,Fast Food,Quick Bites,700,3.6,188,True,False
+Classic Corner,Pune,Viman Nagar,South Indian,Bar,200,4.2,52,True,False
+Spice Bites,Delhi,Saket,Pizza,Food Truck,600,4.2,718,True,False
+Desi Diner,Delhi,Hauz Khas,Thai,Fine Dining,600,4.5,135,True,False
+Spice Palace,Delhi,Connaught Place,Chinese,Food Truck,400,3.7,697,True,False
+Fresh Palace,Bangalore,JP Nagar,Bakery,Delivery Only,800,3.9,922,False,False
+Fresh Express,Surat,Udhna,Biryani,Bakery,300,3.6,275,True,True
+Golden Express,Chennai,Adyar,Fast Food,Casual Dining,600,3.2,124,False,True
+Royal Garden,Mumbai,Powai,North Indian,Bakery,500,5.0,139,True,False
+The Express,Jaipur,Mansarovar,Pizza,Delivery Only,1200,4.4,490,False,False
+Fresh Bites,Hyderabad,Hitech City,Biryani,Delivery Only,1000,4.2,487,True,True
+Fresh Express,Delhi,Saket,Thai,Cafe,150,3.7,37,True,False
+City Corner,Jaipur,Vaishali Nagar,Continental,Cafe,600,3.2,259,True,False
+Star Palace,Surat,Athwa,North Indian,Bakery,200,4.3,149,True,True
+Desi Diner,Chennai,Velachery,Fast Food,Cafe,600,3.6,57,True,False
+Royal Grill,Chennai,Nungambakkam,Bakery,Bar,300,3.9,308,False,False
+Masala Palace,Kolkata,Alipore,Bakery,Bakery,300,3.4,51,False,False
+Urban Grill,Delhi,Hauz Khas,Bakery,Bar,1000,3.8,42,True,True
+Spice Bites,Hyderabad,Hitech City,Biryani,Delivery Only,400,3.4,537,True,True
+Spice Garden,Delhi,Karol Bagh,Thai,Casual Dining,1500,3.4,46,True,False
+Fresh Kitchen,Bangalore,HSR Layout,Chinese,Cafe,1200,3.8,1314,True,False
+Masala Express,Pune,Baner,Bakery,Fine Dining,800,2.8,522,False,False
+Desi Garden,Jaipur,Malviya Nagar,Italian,Food Truck,800,2.9,902,True,False
+Spice Cafe,Ahmedabad,Bodakdev,Fast Food,Bar,1000,3.3,470,False,False
+Star Bites,Bangalore,Jayanagar,Fast Food,Casual Dining,1500,3.6,265,True,False
+Fresh Hub,Jaipur,C-Scheme,South Indian,Food Truck,200,4.2,55,True,False
+City Kitchen,Kolkata,Ballygunge,South Indian,Fine Dining,800,3.6,223,True,True
+Green Kitchen,Jaipur,Vaishali Nagar,Biryani,Fine Dining,700,3.7,37,True,False
+Golden Express,Delhi,Vasant Kunj,Cafe,Bakery,300,3.5,57,True,True
+Royal Kitchen,Bangalore,Whitefield,Cafe,Delivery Only,800,3.9,431,False,True
+Golden Bites,Hyderabad,Banjara Hills,Chinese,Bar,200,3.2,282,True,True
+Classic Hub,Hyderabad,Banjara Hills,Pizza,Delivery Only,200,3.6,120,True,False
+The Garden,Jaipur,Vaishali Nagar,Continental,Fine Dining,300,3.9,628,True,False
+Royal Hub,Hyderabad,Hitech City,Continental,Bar,300,3.8,42,False,False
+Desi Corner,Delhi,Lajpat Nagar,Thai,Casual Dining,700,3.7,262,True,True
+Green Point,Chennai,Egmore,Cafe,Casual Dining,600,3.7,317,True,False
+Star House,Delhi,Vasant Kunj,Continental,Bakery,300,4.0,376,True,False
+Spice Bites,Bangalore,Jayanagar,Bakery,Delivery Only,800,5.0,283,False,True
+The House,Ahmedabad,Navrangpura,North Indian,Food Truck,400,3.2,714,True,True
+Green Grill,Jaipur,Vaishali Nagar,Pizza,Delivery Only,500,5.0,117,True,False
+City Corner,Mumbai,Worli,Bakery,Bakery,500,3.2,82,True,False
+Fresh House,Ahmedabad,Bodakdev,Pizza,Bakery,300,2.4,282,True,False
+Spice Hub,Chennai,Velachery,South Indian,Bar,200,3.4,44,True,False
+Golden Express,Pune,Viman Nagar,South Indian,Quick Bites,600,3.9,131,False,False
+Masala House,Kolkata,Alipore,Chinese,Delivery Only,600,4.8,524,True,True
+City House,Kolkata,Alipore,Fast Food,Casual Dining,200,3.2,745,False,False
+The Diner,Bangalore,Koramangala,North Indian,Cafe,1200,4.0,538,False,False
+The Garden,Hyderabad,Jubilee Hills,Bakery,Bakery,600,2.9,829,True,False
+Spice Hub,Ahmedabad,Navrangpura,Biryani,Bakery,800,4.8,623,True,False
+Masala Diner,Kolkata,Ballygunge,Biryani,Food Truck,400,4.4,1329,True,True
+Fresh Cafe,Jaipur,Mansarovar,Pizza,Quick Bites,500,3.4,68,True,False
+Royal Express,Chennai,T Nagar,Cafe,Delivery Only,400,2.7,1071,True,True
+Royal Hub,Ahmedabad,Bodakdev,South Indian,Bakery,1500,4.5,573,True,False
+Star Cafe,Chennai,Anna Nagar,Fast Food,Cafe,1500,3.6,180,True,False
+Star Garden,Hyderabad,Hitech City,Chinese,Fine Dining,800,4.4,115,True,False
+Golden Corner,Ahmedabad,CG Road,Thai,Cafe,1200,3.7,459,True,True
+Spice House,Ahmedabad,CG Road,Thai,Bar,700,3.7,888,False,True
+Spice Hub,Delhi,Vasant Kunj,Mughlai,Delivery Only,1500,3.4,199,False,False
+Royal Hub,Surat,Vesu,Chinese,Cafe,700,4.1,61,False,True
+Urban Hub,Chennai,Velachery,Chinese,Cafe,600,3.8,97,False,True
+Spice Palace,Delhi,Lajpat Nagar,Fast Food,Fine Dining,1500,4.0,354,False,False
+Classic Garden,Surat,Vesu,Thai,Quick Bites,1000,2.8,56,False,True
+Royal Kitchen,Bangalore,Jayanagar,Bakery,Bakery,1200,4.5,354,True,True
+Desi Kitchen,Surat,Athwa,Fast Food,Fine Dining,1200,4.6,240,True,False
+City Grill,Jaipur,Malviya Nagar,Fast Food,Food Truck,800,3.8,593,True,False
+Fresh Express,Delhi,Hauz Khas,Cafe,Casual Dining,300,4.9,647,True,False
+Masala House,Pune,Kothrud,Continental,Cafe,600,4.8,174,False,False
+Royal Grill,Bangalore,HSR Layout,Biryani,Quick Bites,600,4.1,385,True,False
+Classic Corner,Hyderabad,Jubilee Hills,Chinese,Quick Bites,150,4.5,91,True,False
+Star Express,Bangalore,HSR Layout,Biryani,Bakery,400,4.3,169,True,False
+Fresh Cafe,Chennai,T Nagar,Mughlai,Casual Dining,200,2.6,192,True,False
+Classic Palace,Surat,Udhna,Biryani,Casual Dining,150,3.5,236,True,False
+Golden Point,Ahmedabad,Navrangpura,Fast Food,Casual Dining,200,4.1,479,True,True
+Star Cafe,Kolkata,New Town,Biryani,Casual Dining,700,4.7,614,True,False
+Star Grill,Jaipur,Mansarovar,Fast Food,Quick Bites,700,2.9,915,False,False
+Urban Hub,Surat,Pal,South Indian,Cafe,200,2.7,204,True,False
+The Diner,Bangalore,Jayanagar,Italian,Bar,1000,3.7,1194,True,True
+Spice House,Pune,Viman Nagar,Mughlai,Delivery Only,300,2.5,321,False,False
+Classic House,Pune,Viman Nagar,Chinese,Bar,1200,3.6,102,False,False
+The House,Jaipur,Vaishali Nagar,Thai,Delivery Only,1200,3.9,80,True,False
+Fresh Grill,Delhi,Vasant Kunj,Pizza,Food Truck,1500,3.1,147,True,False
+Spice Hub,Surat,Udhna,Continental,Fine Dining,150,3.7,350,False,False
+Classic Point,Surat,Adajan,Pizza,Cafe,1500,4.3,76,True,True
+City Point,Hyderabad,Jubilee Hills,North Indian,Delivery Only,600,3.4,78,True,True
+Star Cafe,Kolkata,Alipore,Thai,Delivery Only,150,3.2,47,False,True
+Spice Express,Pune,Viman Nagar,Bakery,Delivery Only,1000,3.6,89,True,False
+Desi Point,Pune,Aundh,Thai,Bakery,1500,3.1,155,False,False
+Golden Cafe,Surat,Pal,Mughlai,Fine Dining,400,4.9,32,True,False
+Urban Hub,Chennai,Egmore,Cafe,Fine Dining,800,3.7,501,True,False
+City Corner,Chennai,Velachery,Fast Food,Quick Bites,1200,3.3,640,False,False
+Urban Express,Bangalore,Jayanagar,Fast Food,Casual Dining,500,3.8,781,False,True
+Golden Hub,Chennai,Egmore,Cafe,Delivery Only,400,3.6,512,True,False
+Green Cafe,Chennai,Anna Nagar,Chinese,Quick Bites,1200,3.6,433,False,False
+Urban Point,Jaipur,Malviya Nagar,Italian,Fine Dining,150,3.4,158,True,False
+City Palace,Delhi,Karol Bagh,Bakery,Cafe,150,3.4,218,False,True
+Desi Kitchen,Ahmedabad,Satellite,Bakery,Fine Dining,500,2.8,206,True,False
+The Corner,Surat,Athwa,Italian,Casual Dining,300,4.5,432,True,True
+Classic Garden,Bangalore,Koramangala,Cafe,Food Truck,150,4.0,235,True,False
+Fresh Diner,Pune,Viman Nagar,Fast Food,Delivery Only,1500,3.9,247,False,False
+Masala Express,Ahmedabad,CG Road,Fast Food,Fine Dining,200,3.6,248,True,True
+Golden Garden,Chennai,Egmore,Cafe,Cafe,150,3.1,103,False,False
+Royal Corner,Hyderabad,Ameerpet,Chinese,Bar,700,3.2,26,False,False
+The Grill,Delhi,Karol Bagh,Chinese,Cafe,800,2.8,136,True,True
+Masala Garden,Hyderabad,Banjara Hills,Mughlai,Food Truck,600,3.3,58,True,False
+Royal Express,Chennai,Velachery,Bakery,Bakery,400,3.1,683,True,False
+Urban Garden,Bangalore,Indiranagar,Pizza,Food Truck,200,4.7,487,False,False
+Classic House,Hyderabad,Gachibowli,Chinese,Delivery Only,300,4.2,227,True,False
+Royal Hub,Jaipur,Malviya Nagar,Mughlai,Fine Dining,400,3.7,285,False,False
+The Hub,Jaipur,Mansarovar,Cafe,Bakery,200,3.2,430,False,True
+Fresh Bites,Hyderabad,Ameerpet,Continental,Cafe,300,3.1,120,True,False
+The Express,Hyderabad,Jubilee Hills,Cafe,Delivery Only,200,3.6,155,False,False
+Fresh Palace,Jaipur,Vaishali Nagar,Pizza,Delivery Only,1200,4.3,152,True,False
+Classic Bites,Mumbai,Bandra,Pizza,Food Truck,150,4.8,1311,False,True
+Fresh Kitchen,Kolkata,New Town,Biryani,Quick Bites,1000,2.9,52,True,True
+City House,Kolkata,Ballygunge,Chinese,Cafe,1500,4.0,69,False,False
+Star Diner,Ahmedabad,CG Road,Pizza,Bar,200,3.3,81,False,False
+Spice Point,Pune,Baner,South Indian,Cafe,1000,3.4,120,True,False
+Star Corner,Mumbai,Powai,North Indian,Food Truck,800,3.7,178,False,False
+Golden Cafe,Kolkata,Behala,Italian,Fine Dining,800,3.2,1231,True,True
+Green Bites,Delhi,Connaught Place,North Indian,Bar,1200,3.6,1066,True,True
+The Cafe,Surat,Udhna,North Indian,Delivery Only,1200,3.2,621,False,False
+The Diner,Mumbai,Powai,Pizza,Delivery Only,400,3.4,76,False,True
+Urban Cafe,Chennai,Velachery,Italian,Bakery,1200,4.2,351,False,False
+The Hub,Bangalore,JP Nagar,Bakery,Fine Dining,700,3.8,274,True,False
+Urban Palace,Bangalore,Jayanagar,Bakery,Bar,1000,4.2,118,True,True
+Golden Corner,Kolkata,Salt Lake,Thai,Bakery,700,3.3,137,True,True
+Spice Express,Jaipur,MI Road,Mughlai,Fine Dining,400,4.0,186,True,False
+City Cafe,Jaipur,Vaishali Nagar,Pizza,Bar,1000,2.7,56,False,True
+Star Point,Hyderabad,Jubilee Hills,Biryani,Quick Bites,800,3.7,302,True,True
+The Bites,Mumbai,Andheri,Fast Food,Bar,1500,4.1,70,False,False
+Golden Kitchen,Surat,Vesu,Cafe,Fine Dining,800,2.7,216,True,False
+Classic Point,Hyderabad,Jubilee Hills,Cafe,Quick Bites,800,3.3,143,True,False
+Star Palace,Kolkata,New Town,Italian,Bakery,500,3.7,63,True,False
+Royal Point,Chennai,Adyar,Fast Food,Bakery,1000,4.3,108,True,False
+Classic Cafe,Pune,Hinjewadi,Italian,Bakery,600,3.4,363,True,True
+Masala Corner,Bangalore,Whitefield,North Indian,Food Truck,1000,4.0,211,False,False
+Green Express,Bangalore,JP Nagar,Italian,Bakery,400,4.6,179,True,False
+Fresh Diner,Pune,Hinjewadi,Fast Food,Delivery Only,1500,4.0,552,False,False
+Star Palace,Pune,Koregaon Park,Chinese,Cafe,1000,3.6,1025,True,True
+City Diner,Jaipur,Jagatpura,North Indian,Quick Bites,1500,3.9,855,True,True
+Fresh House,Hyderabad,Banjara Hills,South Indian,Cafe,150,3.3,79,True,False
+The Hub,Surat,Citylight,Bakery,Delivery Only,1500,3.8,276,True,True
+Star Grill,Kolkata,Park Street,North Indian,Casual Dining,1000,3.6,573,False,False
+Star Diner,Jaipur,C-Scheme,Cafe,Bar,300,3.9,87,True,True
+Royal House,Hyderabad,Gachibowli,Continental,Food Truck,600,3.5,73,True,False
+Royal Palace,Ahmedabad,CG Road,Continental,Fine Dining,400,3.9,348,True,False
+Fresh Kitchen,Mumbai,Worli,South Indian,Bar,700,3.4,242,True,False
+Desi House,Mumbai,Powai,Cafe,Cafe,200,4.2,169,True,False
+Classic Express,Delhi,Lajpat Nagar,Thai,Casual Dining,400,3.5,528,True,False
+The Diner,Mumbai,Juhu,South Indian,Food Truck,1000,2.5,206,False,False
+Spice Garden,Mumbai,Andheri,Italian,Cafe,700,3.1,127,True,False
+Masala Point,Surat,Adajan,Pizza,Bakery,700,3.7,99,False,True
+Green Bites,Jaipur,Vaishali Nagar,Cafe,Bakery,150,4.7,709,True,False
+Golden Express,Surat,Athwa,Continental,Bar,600,4.2,730,True,False
+Classic Palace,Hyderabad,Gachibowli,Biryani,Bar,700,2.4,313,True,False
+Royal Grill,Delhi,Hauz Khas,Continental,Food Truck,400,2.8,64,False,True
+Royal Bites,Kolkata,Park Street,Cafe,Cafe,700,4.4,494,True,False
+Royal Diner,Chennai,Adyar,Mughlai,Bakery,500,4.1,692,True,True
+Urban Hub,Ahmedabad,Satellite,Thai,Bar,200,5.0,486,True,True
+City Corner,Surat,Adajan,Continental,Bakery,700,3.4,105,True,False
+Spice Grill,Jaipur,Vaishali Nagar,Italian,Cafe,1500,3.2,428,True,True
+Golden Corner,Chennai,Velachery,Mughlai,Cafe,200,3.7,451,True,False
+Desi Express,Ahmedabad,Bodakdev,South Indian,Bakery,500,3.4,648,True,False
+The Corner,Surat,Pal,Italian,Delivery Only,200,4.3,55,True,False
+Desi Garden,Surat,Vesu,Pizza,Bakery,800,3.4,582,True,False
+City House,Chennai,Velachery,Biryani,Fine Dining,800,3.5,498,True,True
+City House,Ahmedabad,Satellite,Continental,Fine Dining,600,3.1,68,True,False
+Masala Express,Surat,Udhna,Italian,Cafe,1500,4.2,401,False,True
+Fresh Diner,Hyderabad,Ameerpet,Mughlai,Food Truck,200,3.1,327,True,False
+City Corner,Chennai,Anna Nagar,Italian,Food Truck,1500,3.9,107,True,False
+Star Point,Ahmedabad,Vastrapur,Continental,Delivery Only,1200,4.8,147,True,False
+Royal Bites,Jaipur,C-Scheme,North Indian,Bakery,1000,2.6,205,False,False
+Desi Corner,Pune,Aundh,Chinese,Casual Dining,1200,4.6,902,False,False
+Star Point,Kolkata,Alipore,South Indian,Casual Dining,200,3.9,231,True,True
+Fresh Palace,Jaipur,Mansarovar,Continental,Fine Dining,800,3.0,303,True,False
+Golden Corner,Jaipur,MI Road,Chinese,Bakery,150,3.8,377,True,True
+Fresh Cafe,Delhi,Saket,Cafe,Cafe,600,4.1,787,True,False
+Masala Express,Ahmedabad,Navrangpura,Biryani,Delivery Only,200,3.2,277,True,False
+Desi Bites,Delhi,Vasant Kunj,Fast Food,Casual Dining,200,4.0,299,True,False
+Spice House,Bangalore,JP Nagar,Cafe,Fine Dining,1000,4.7,837,True,False
+Spice Palace,Kolkata,Behala,Mughlai,Fine Dining,700,3.4,799,False,True
+Classic Corner,Kolkata,Ballygunge,Pizza,Casual Dining,1200,3.1,1276,True,False
+Royal Garden,Mumbai,Bandra,Cafe,Fine Dining,400,3.6,567,True,False
+Royal Grill,Jaipur,Jagatpura,Chinese,Bakery,600,3.7,288,True,False
+City Garden,Ahmedabad,Satellite,Thai,Bakery,1200,4.4,172,True,False
+Masala Grill,Pune,Viman Nagar,Biryani,Delivery Only,1200,3.6,507,True,False
+Golden Bites,Surat,Vesu,South Indian,Cafe,600,3.4,21,True,True
+Classic Diner,Pune,Viman Nagar,Cafe,Cafe,1000,3.1,251,True,False
+Masala Palace,Kolkata,Salt Lake,Pizza,Cafe,800,2.7,777,False,False
+Urban Express,Jaipur,Mansarovar,Chinese,Delivery Only,500,2.9,421,True,True
+City Hub,Mumbai,Powai,Biryani,Casual Dining,800,2.9,200,True,True
+Fresh Diner,Ahmedabad,Satellite,Pizza,Delivery Only,700,3.5,65,False,False
+Green Hub,Surat,Pal,North Indian,Fine Dining,500,2.8,78,True,False
+Classic Bites,Bangalore,Whitefield,Mughlai,Delivery Only,1000,2.1,758,False,True
+City Bites,Jaipur,Jagatpura,Biryani,Casual Dining,800,3.7,155,False,True
+Royal Express,Hyderabad,Banjara Hills,Fast Food,Casual Dining,800,4.8,23,True,False
+Spice Garden,Hyderabad,Jubilee Hills,Italian,Bakery,1200,4.4,346,False,False
+Golden Garden,Hyderabad,Madhapur,Italian,Casual Dining,1200,3.5,46,True,False
+Star Palace,Bangalore,Koramangala,Biryani,Food Truck,500,3.0,1750,False,False
+Masala Diner,Bangalore,Indiranagar,Pizza,Casual Dining,500,5.0,40,False,True
+Fresh Diner,Bangalore,JP Nagar,Cafe,Bakery,400,3.7,435,False,False
+Desi Bites,Chennai,Adyar,Bakery,Bar,700,3.8,88,True,True
+Urban Garden,Jaipur,MI Road,Cafe,Food Truck,600,3.6,83,True,False
+Urban Bites,Delhi,Saket,Cafe,Delivery Only,1500,3.7,269,False,False
+Urban Grill,Kolkata,New Town,Italian,Bar,400,3.4,40,True,False
+Desi Kitchen,Jaipur,MI Road,Continental,Cafe,1200,3.5,242,True,False
+Fresh Express,Delhi,Connaught Place,Bakery,Delivery Only,150,4.6,194,True,True
+Golden Bites,Kolkata,Behala,Italian,Cafe,1500,4.4,70,True,True
+Spice Kitchen,Pune,Kothrud,Fast Food,Quick Bites,600,2.5,80,False,False
+Masala Bites,Chennai,Anna Nagar,Cafe,Fine Dining,700,2.9,329,False,True
+Star Palace,Hyderabad,Gachibowli,Mughlai,Quick Bites,300,3.2,177,False,True
+Spice Express,Mumbai,Bandra,North Indian,Bakery,200,4.3,28,True,False
+Urban Grill,Hyderabad,Jubilee Hills,Pizza,Quick Bites,200,4.5,95,True,False
+The Garden,Kolkata,Behala,Chinese,Cafe,200,4.1,25,False,False
+Spice Corner,Bangalore,JP Nagar,Mughlai,Bakery,400,3.0,52,False,False
+Classic Point,Ahmedabad,Vastrapur,Italian,Quick Bites,200,3.4,337,True,True
+Desi Bites,Pune,Baner,Pizza,Bakery,300,4.0,101,True,False
+Green Hub,Jaipur,Mansarovar,Continental,Food Truck,150,3.6,404,False,False
+Green Express,Jaipur,Malviya Nagar,Italian,Bar,500,3.5,600,False,True
+Star Kitchen,Delhi,Lajpat Nagar,Italian,Delivery Only,1500,3.5,350,False,True
+Star Palace,Pune,Baner,Chinese,Bar,1200,4.4,88,True,False
+Golden Cafe,Ahmedabad,Satellite,South Indian,Casual Dining,1200,4.1,23,True,True
+City Corner,Mumbai,Worli,Pizza,Food Truck,1500,3.5,46,False,False
+Royal Hub,Kolkata,Salt Lake,South Indian,Cafe,500,3.9,184,True,False
+Desi Palace,Bangalore,Jayanagar,Thai,Bakery,700,2.9,689,False,False
+Royal Corner,Delhi,Connaught Place,Fast Food,Bar,400,3.4,110,True,True
+Desi Point,Ahmedabad,Prahlad Nagar,Continental,Casual Dining,500,4.3,163,False,False
+Urban Hub,Delhi,Saket,North Indian,Cafe,150,2.8,313,True,False
+Masala Bites,Chennai,Anna Nagar,Chinese,Bakery,300,4.1,177,False,False
+Masala Garden,Pune,Hinjewadi,Pizza,Food Truck,1000,2.5,124,True,False
+Fresh Garden,Delhi,Hauz Khas,Mughlai,Delivery Only,1000,4.7,909,True,True
+Masala Bites,Pune,Baner,Chinese,Food Truck,200,3.4,628,False,False
+Fresh House,Jaipur,Malviya Nagar,North Indian,Casual Dining,150,3.9,220,True,True
+Desi Corner,Bangalore,Indiranagar,Chinese,Casual Dining,1000,3.8,186,False,False
+Classic House,Pune,Koregaon Park,Italian,Bar,600,3.8,26,True,True
+The Corner,Jaipur,MI Road,Bakery,Casual Dining,300,3.9,321,True,False
+Fresh Kitchen,Ahmedabad,Navrangpura,Fast Food,Food Truck,600,2.7,109,True,False
+Urban Garden,Hyderabad,Gachibowli,Fast Food,Food Truck,1200,3.8,1268,True,False
+The Cafe,Hyderabad,Madhapur,Cafe,Fine Dining,300,3.6,243,True,False
+City Point,Pune,Hinjewadi,Bakery,Casual Dining,600,3.4,25,True,False
+Fresh Kitchen,Chennai,T Nagar,South Indian,Fine Dining,1000,3.2,757,True,False
+Masala House,Chennai,Adyar,South Indian,Casual Dining,400,3.8,116,False,False
+City Bites,Delhi,Saket,Continental,Quick Bites,1000,3.1,262,True,False
+Golden Grill,Surat,Pal,North Indian,Bar,1500,4.3,89,True,True
+Green Bites,Kolkata,Salt Lake,Cafe,Bakery,600,4.0,23,True,False
+Fresh Express,Bangalore,Whitefield,Continental,Quick Bites,300,3.9,295,True,True
+Fresh Grill,Kolkata,Park Street,South Indian,Bakery,400,4.3,348,True,False
+Urban Diner,Delhi,Connaught Place,Chinese,Food Truck,1200,2.6,239,True,True
+Golden Grill,Hyderabad,Jubilee Hills,Biryani,Bar,1000,2.9,34,True,False
+Green Bites,Mumbai,Colaba,Pizza,Delivery Only,1000,4.0,45,False,False
+Spice Cafe,Delhi,Karol Bagh,Chinese,Quick Bites,150,3.3,297,True,True
+Royal Kitchen,Pune,Koregaon Park,Bakery,Quick Bites,1200,3.3,122,False,False
+Royal Kitchen,Hyderabad,Gachibowli,Bakery,Delivery Only,300,2.9,151,True,False
+City Palace,Mumbai,Colaba,Chinese,Bar,700,3.1,270,True,True
+Fresh Diner,Bangalore,Koramangala,Biryani,Fine Dining,300,4.3,213,True,False
+City Hub,Surat,Athwa,Continental,Fine Dining,1500,4.0,415,True,False
+Green Palace,Mumbai,Powai,South Indian,Food Truck,700,3.8,92,True,False
+Fresh Hub,Hyderabad,Gachibowli,Bakery,Casual Dining,700,3.4,225,False,False
+The House,Pune,Viman Nagar,Continental,Bakery,700,3.8,292,True,True
+Urban Garden,Hyderabad,Jubilee Hills,North Indian,Food Truck,150,4.4,53,True,False
+Star Point,Bangalore,Koramangala,South Indian,Fine Dining,1500,3.3,43,True,False
+Green Garden,Hyderabad,Hitech City,Continental,Bar,600,3.7,369,True,True
+Spice Garden,Pune,Baner,Continental,Casual Dining,600,4.8,191,False,False
+Royal Kitchen,Ahmedabad,Prahlad Nagar,Thai,Food Truck,300,4.1,501,True,True
+Urban Garden,Surat,Vesu,Italian,Casual Dining,1000,3.4,375,True,True
+Spice Garden,Bangalore,Jayanagar,Biryani,Cafe,600,4.1,154,True,True
+Desi Corner,Bangalore,JP Nagar,South Indian,Bakery,200,2.8,48,True,False
+Masala Corner,Delhi,Vasant Kunj,Biryani,Food Truck,600,3.7,81,True,True
+Masala Garden,Ahmedabad,Navrangpura,Bakery,Bakery,300,4.1,254,False,False
+Masala Grill,Hyderabad,Jubilee Hills,Bakery,Cafe,700,3.9,512,True,False
+The Diner,Bangalore,JP Nagar,Cafe,Casual Dining,1200,4.1,342,True,False
+Fresh Diner,Pune,Aundh,Continental,Fine Dining,1500,4.2,106,False,True
+Royal Point,Delhi,Vasant Kunj,Italian,Bakery,600,4.0,221,True,False
+Masala Bites,Pune,Aundh,Mughlai,Casual Dining,500,4.0,79,True,True
+Masala Corner,Chennai,T Nagar,South Indian,Casual Dining,150,3.8,271,True,False
+Royal Express,Kolkata,Alipore,Mughlai,Bar,600,3.1,794,False,False
+The House,Hyderabad,Hitech City,Chinese,Delivery Only,200,4.3,1082,True,False
+Masala Bites,Delhi,Saket,South Indian,Bakery,300,3.7,614,True,True
+Spice Garden,Delhi,Karol Bagh,Biryani,Delivery Only,150,4.1,578,True,False
+City Point,Bangalore,JP Nagar,North Indian,Quick Bites,600,4.3,31,True,True
+The Corner,Jaipur,Mansarovar,Fast Food,Food Truck,500,3.4,292,True,True
+City Bites,Jaipur,Vaishali Nagar,Mughlai,Cafe,150,3.4,44,True,True
+Spice Palace,Surat,Pal,Mughlai,Fine Dining,200,3.5,377,True,True
+Fresh Palace,Delhi,Lajpat Nagar,Mughlai,Quick Bites,500,4.5,40,True,False
+Urban Diner,Delhi,Karol Bagh,Bakery,Bar,300,3.2,133,True,False
+Golden Garden,Mumbai,Bandra,Fast Food,Delivery Only,800,4.6,135,True,True
+Star Corner,Bangalore,JP Nagar,Cafe,Quick Bites,200,3.8,314,False,False
+Star Palace,Hyderabad,Gachibowli,Thai,Casual Dining,700,3.9,99,False,False
+Masala Kitchen,Surat,Citylight,Italian,Delivery Only,500,4.2,27,True,False
+Spice Cafe,Surat,Vesu,Thai,Cafe,200,3.7,859,True,True
+Green Palace,Bangalore,Indiranagar,North Indian,Bar,200,4.3,501,False,False
+Star Corner,Surat,Citylight,Fast Food,Bakery,200,3.4,216,True,False
+Classic Hub,Pune,Kothrud,Fast Food,Delivery Only,150,4.5,316,False,False
+Classic Bites,Delhi,Connaught Place,Pizza,Cafe,300,3.4,184,False,False
+Golden Corner,Surat,Udhna,South Indian,Food Truck,1000,4.6,421,True,False
+City Diner,Ahmedabad,Bodakdev,Continental,Delivery Only,150,3.4,151,True,False
+Masala Cafe,Surat,Adajan,Bakery,Bar,150,3.5,121,True,False
+Golden Grill,Ahmedabad,Vastrapur,Fast Food,Bakery,150,3.1,32,True,False
+Urban Grill,Delhi,Vasant Kunj,Italian,Cafe,500,3.2,25,False,False
+City Point,Kolkata,Ballygunge,Continental,Quick Bites,400,3.7,165,True,True
+Golden Point,Jaipur,Mansarovar,Biryani,Casual Dining,1000,3.8,361,True,True
+The Cafe,Kolkata,Park Street,Chinese,Casual Dining,300,4.3,888,True,True
+Fresh Hub,Ahmedabad,Vastrapur,North Indian,Bakery,400,3.6,208,True,False
+Classic Express,Delhi,Hauz Khas,Bakery,Casual Dining,400,3.0,1438,True,False
+Masala Point,Ahmedabad,Satellite,Continental,Bakery,600,3.9,99,True,False
+Green Cafe,Chennai,Egmore,North Indian,Bar,150,3.8,300,True,False
+Star Kitchen,Hyderabad,Ameerpet,Bakery,Fine Dining,500,4.0,235,False,False
+The Cafe,Mumbai,Juhu,Mughlai,Cafe,1500,3.3,94,True,False
+Fresh Grill,Surat,Vesu,Fast Food,Food Truck,700,3.4,81,True,False
+Star Palace,Ahmedabad,Navrangpura,Fast Food,Bar,1200,3.3,37,True,True
+Fresh Bites,Jaipur,Vaishali Nagar,Bakery,Food Truck,500,4.4,1063,False,True
+Masala Palace,Chennai,Velachery,Bakery,Bakery,500,4.6,377,True,False
+Desi House,Hyderabad,Ameerpet,Chinese,Fine Dining,150,3.4,70,False,False
+Golden Corner,Bangalore,HSR Layout,Cafe,Casual Dining,1500,3.4,96,True,False
+Green House,Kolkata,Behala,Cafe,Casual Dining,1200,4.1,250,False,False
+Golden Diner,Hyderabad,Ameerpet,Bakery,Delivery Only,1500,4.6,48,True,False
+Masala Grill,Jaipur,Jagatpura,Chinese,Food Truck,200,4.8,649,True,True
+Urban Cafe,Jaipur,Jagatpura,Chinese,Bakery,1500,3.3,678,True,True
+Golden Express,Chennai,Anna Nagar,Pizza,Bakery,600,3.5,954,True,False
+Royal Palace,Ahmedabad,Vastrapur,North Indian,Quick Bites,800,3.9,339,True,False
+Green House,Jaipur,Malviya Nagar,Fast Food,Bar,150,3.9,260,True,True
+Royal Express,Surat,Pal,Mughlai,Cafe,600,3.6,159,False,True
+Green Diner,Bangalore,JP Nagar,Biryani,Casual Dining,150,3.2,110,True,False
+Desi Corner,Bangalore,HSR Layout,Mughlai,Quick Bites,300,3.7,45,False,False
+Green Point,Kolkata,New Town,Mughlai,Bar,150,4.8,94,True,False
+Desi Point,Mumbai,Andheri,Biryani,Fine Dining,150,3.4,591,False,True
+City Hub,Hyderabad,Madhapur,Cafe,Bakery,500,3.8,225,True,True
+Fresh Point,Chennai,Nungambakkam,Chinese,Quick Bites,150,5.0,542,True,False
+Urban Express,Surat,Pal,Thai,Bakery,700,3.4,148,False,True
+Masala Diner,Hyderabad,Jubilee Hills,Chinese,Bar,150,4.1,113,True,True
+Desi Kitchen,Mumbai,Colaba,Continental,Cafe,200,4.8,652,True,False
+Royal Palace,Chennai,Anna Nagar,Thai,Casual Dining,1200,4.1,590,True,False
+Royal Hub,Mumbai,Juhu,Cafe,Quick Bites,700,4.4,625,True,False
+Desi Kitchen,Ahmedabad,Navrangpura,Cafe,Cafe,400,4.2,378,False,False
+Classic Garden,Kolkata,Behala,Bakery,Quick Bites,1500,4.0,361,False,False
+Royal Grill,Bangalore,Koramangala,Pizza,Quick Bites,1000,4.5,71,False,False
+Star Cafe,Delhi,Lajpat Nagar,Mughlai,Fine Dining,1200,4.1,658,True,False
+Green Point,Kolkata,Ballygunge,Fast Food,Cafe,150,3.6,142,False,False
+Royal Garden,Pune,Hinjewadi,Italian,Casual Dining,150,3.8,428,False,True
+Masala Bites,Ahmedabad,Navrangpura,Chinese,Quick Bites,1000,3.9,555,True,False
+Royal Diner,Hyderabad,Banjara Hills,Mughlai,Food Truck,500,3.5,232,True,True
+Royal Kitchen,Chennai,Anna Nagar,Biryani,Bakery,700,3.8,319,False,True
+Classic Grill,Bangalore,Jayanagar,Bakery,Cafe,600,3.7,110,True,False
+City Express,Delhi,Lajpat Nagar,Biryani,Bakery,300,4.1,474,True,False
+Royal Diner,Kolkata,Behala,Cafe,Delivery Only,700,5.0,53,False,True
+Classic Palace,Mumbai,Colaba,Chinese,Quick Bites,700,3.8,1008,False,False
+Desi Point,Bangalore,Indiranagar,Continental,Bar,600,4.6,145,False,True
+Royal Grill,Ahmedabad,CG Road,Mughlai,Quick Bites,700,4.1,52,True,True
+Star Point,Pune,Hinjewadi,North Indian,Fine Dining,1500,3.8,850,True,False
+Fresh House,Surat,Udhna,South Indian,Bar,1500,3.4,127,False,True
+Star Express,Kolkata,Ballygunge,Chinese,Casual Dining,150,3.8,389,False,True
+Golden Kitchen,Bangalore,JP Nagar,South Indian,Delivery Only,600,3.8,147,True,False
+Fresh Express,Hyderabad,Madhapur,Thai,Bar,700,3.3,310,True,True
+Fresh Point,Ahmedabad,CG Road,South Indian,Delivery Only,800,3.4,445,True,True
+Star Kitchen,Mumbai,Bandra,South Indian,Bar,700,3.9,27,True,False
+Desi Palace,Surat,Athwa,Continental,Food Truck,1000,4.6,364,False,True
+Star Garden,Pune,Viman Nagar,Biryani,Casual Dining,400,3.7,197,True,False
+Desi Cafe,Ahmedabad,Satellite,Cafe,Bakery,800,2.8,73,True,True
+Masala Bites,Pune,Koregaon Park,Biryani,Food Truck,1000,2.4,495,False,False
+Classic Cafe,Bangalore,Indiranagar,Mughlai,Cafe,700,3.1,45,True,False
+Urban Bites,Delhi,Karol Bagh,Pizza,Fine Dining,800,4.1,362,True,False
+Classic Hub,Mumbai,Andheri,Bakery,Quick Bites,800,2.9,923,True,False
+Fresh Hub,Ahmedabad,Prahlad Nagar,North Indian,Casual Dining,1000,4.2,69,True,False
+Classic Garden,Surat,Pal,Chinese,Cafe,200,4.1,183,True,False
+Golden Corner,Jaipur,Vaishali Nagar,Pizza,Bar,1200,3.6,325,False,True
+Masala Point,Chennai,Nungambakkam,Mughlai,Cafe,300,2.8,1260,True,False
+Green Cafe,Chennai,Nungambakkam,Cafe,Bakery,1000,3.3,177,False,True
+Desi Diner,Chennai,Nungambakkam,Bakery,Bakery,1500,3.6,91,True,False
+Fresh Garden,Jaipur,Mansarovar,Cafe,Bakery,200,3.9,29,True,False
+Royal Kitchen,Kolkata,Ballygunge,Bakery,Food Truck,700,2.9,619,True,False
+Golden Palace,Bangalore,Whitefield,North Indian,Casual Dining,400,4.6,212,True,True
+Urban Express,Bangalore,Koramangala,North Indian,Food Truck,400,3.9,462,False,True
+Green Hub,Surat,Udhna,Bakery,Fine Dining,1500,4.0,578,False,False
+Desi House,Chennai,Nungambakkam,Cafe,Casual Dining,700,4.1,62,True,False
+Green Palace,Mumbai,Worli,North Indian,Food Truck,400,4.5,29,False,False
+Spice Palace,Pune,Koregaon Park,Continental,Fine Dining,400,3.8,497,True,False
+Golden Hub,Bangalore,Whitefield,Chinese,Quick Bites,700,4.1,217,True,False
+Masala Diner,Bangalore,Koramangala,Chinese,Food Truck,150,3.3,87,True,False
+Golden Express,Bangalore,JP Nagar,Biryani,Casual Dining,1500,4.8,222,False,False
+Spice Hub,Jaipur,MI Road,Biryani,Quick Bites,600,3.8,113,False,True
+Royal House,Jaipur,C-Scheme,Chinese,Bar,1000,3.3,499,False,False
+Green Garden,Hyderabad,Madhapur,Bakery,Bakery,600,3.4,23,True,False
+Fresh Cafe,Ahmedabad,CG Road,Thai,Casual Dining,200,2.6,42,False,False
+City Bites,Surat,Athwa,Continental,Fine Dining,150,3.4,294,False,False
+Star Hub,Chennai,Adyar,Thai,Food Truck,150,2.2,123,False,False
+Star Bites,Ahmedabad,Satellite,North Indian,Food Truck,1500,4.2,474,True,False
+Desi Palace,Bangalore,Indiranagar,Thai,Casual Dining,1500,4.0,32,True,True
+City Palace,Kolkata,Park Street,South Indian,Fine Dining,1000,3.1,103,False,False
+Royal Kitchen,Bangalore,Indiranagar,North Indian,Delivery Only,600,3.7,1315,True,True
+City Corner,Chennai,Adyar,Thai,Quick Bites,1200,3.7,308,True,False
+Royal Hub,Kolkata,Park Street,Pizza,Bakery,150,3.0,383,True,False
+Royal Grill,Surat,Udhna,South Indian,Casual Dining,200,3.6,138,True,False
+City Palace,Chennai,Anna Nagar,Continental,Quick Bites,500,3.7,238,True,False
+Star Grill,Ahmedabad,CG Road,Chinese,Fine Dining,300,3.6,30,False,False
+Spice Bites,Bangalore,Koramangala,Fast Food,Bakery,150,3.3,44,False,False
+Golden Cafe,Mumbai,Worli,Continental,Bar,1000,3.1,271,False,True
+Spice Diner,Pune,Baner,Italian,Bar,1500,3.5,370,False,True
+Classic Kitchen,Surat,Citylight,Fast Food,Fine Dining,200,3.4,74,True,False
+Golden Bites,Ahmedabad,Prahlad Nagar,Bakery,Quick Bites,500,4.0,53,False,True
+Desi Cafe,Surat,Adajan,Mughlai,Bakery,600,4.5,29,True,False
+Fresh House,Chennai,Nungambakkam,Continental,Quick Bites,400,4.3,845,True,False
+Urban Corner,Chennai,T Nagar,Cafe,Cafe,1200,3.7,390,False,False
+Desi Corner,Mumbai,Juhu,Biryani,Fine Dining,400,3.3,634,False,False
+Urban Grill,Pune,Kothrud,Chinese,Bakery,800,4.2,144,True,False
+Golden Diner,Jaipur,Mansarovar,South Indian,Cafe,1500,4.1,525,False,True
+Desi Kitchen,Hyderabad,Madhapur,Fast Food,Quick Bites,200,4.5,200,True,False
+Star Hub,Surat,Athwa,Pizza,Fine Dining,150,3.8,329,False,False
+Golden Diner,Bangalore,HSR Layout,Biryani,Bar,400,4.7,45,False,False
+The Palace,Jaipur,C-Scheme,Thai,Quick Bites,700,3.8,38,True,False
+Spice Diner,Surat,Citylight,Bakery,Cafe,1000,3.3,636,True,False
+Green Express,Surat,Vesu,Bakery,Cafe,800,3.4,94,True,True
+Green Hub,Delhi,Lajpat Nagar,Fast Food,Bakery,400,4.0,342,True,False
+Urban Bites,Kolkata,Behala,Mughlai,Delivery Only,150,3.4,226,True,False
+Classic Diner,Jaipur,Malviya Nagar,Bakery,Food Truck,500,4.7,97,False,False
+Green Hub,Kolkata,Ballygunge,Biryani,Quick Bites,1000,4.0,1702,True,False
+Star Diner,Pune,Kothrud,Biryani,Delivery Only,800,3.7,86,False,True
+Green Diner,Bangalore,Indiranagar,Italian,Quick Bites,1000,3.8,362,False,False
+Urban Point,Bangalore,Koramangala,Biryani,Quick Bites,1500,3.5,628,True,False
+Spice Palace,Ahmedabad,Vastrapur,Bakery,Delivery Only,800,2.7,409,True,False
+Spice Diner,Mumbai,Worli,Italian,Casual Dining,300,3.4,147,False,False
+Spice Hub,Jaipur,Malviya Nagar,North Indian,Cafe,150,4.6,159,True,False
+Green Express,Surat,Citylight,Continental,Casual Dining,1500,3.8,193,True,True
+Spice Garden,Ahmedabad,Prahlad Nagar,Mughlai,Cafe,400,4.3,407,True,False
+Urban Express,Surat,Citylight,Bakery,Food Truck,300,4.3,712,False,False
+Royal Kitchen,Surat,Vesu,South Indian,Fine Dining,700,3.7,184,True,True
+Spice Express,Jaipur,Mansarovar,Thai,Bar,300,4.1,750,False,True
+Spice Garden,Surat,Citylight,North Indian,Quick Bites,200,2.8,90,True,False
+The Point,Mumbai,Powai,Bakery,Bar,1000,4.6,416,True,False
+Masala Point,Kolkata,Alipore,Italian,Delivery Only,700,4.5,62,True,False
+Royal Grill,Delhi,Saket,Pizza,Cafe,500,4.0,79,True,True
+Masala Kitchen,Jaipur,Mansarovar,Pizza,Food Truck,400,3.9,101,True,False
+Masala House,Jaipur,Malviya Nagar,South Indian,Casual Dining,700,3.7,105,False,True
+Golden Grill,Pune,Viman Nagar,South Indian,Cafe,700,4.4,633,False,False
+City Cafe,Kolkata,Ballygunge,Continental,Bakery,1200,4.2,153,True,False
+Star Express,Jaipur,Vaishali Nagar,Thai,Delivery Only,300,2.0,289,True,False
+Desi Bites,Chennai,Egmore,Continental,Bakery,700,3.5,1066,False,True
+City House,Hyderabad,Madhapur,Mughlai,Cafe,200,3.0,109,True,False
+The Bites,Surat,Vesu,Cafe,Casual Dining,300,2.9,465,True,False
+Green House,Ahmedabad,Satellite,Continental,Bar,200,4.4,62,True,False
+Star Grill,Surat,Udhna,North Indian,Bar,700,3.7,100,False,False
+The Cafe,Surat,Udhna,North Indian,Cafe,1500,4.0,42,True,False
+Star Point,Jaipur,C-Scheme,Fast Food,Fine Dining,150,3.7,143,False,False
+The Diner,Surat,Adajan,Chinese,Casual Dining,600,2.9,549,True,False
+Classic Cafe,Chennai,Nungambakkam,Pizza,Bakery,1500,2.8,308,True,False
+Masala Hub,Mumbai,Powai,Cafe,Quick Bites,200,3.4,388,False,False
+Fresh Corner,Pune,Viman Nagar,Biryani,Food Truck,400,3.5,31,False,True
+Star Bites,Mumbai,Powai,Fast Food,Cafe,700,3.5,419,False,True
+Classic Grill,Chennai,Egmore,Biryani,Quick Bites,1000,3.5,577,True,False
+Desi Express,Ahmedabad,Bodakdev,Pizza,Delivery Only,400,4.9,511,True,False
+Desi Cafe,Mumbai,Worli,Mughlai,Quick Bites,500,4.3,89,True,False
+The Point,Hyderabad,Hitech City,Biryani,Bar,600,3.8,55,False,False
+Urban Bites,Hyderabad,Madhapur,Fast Food,Quick Bites,700,3.7,247,False,False
+Golden Diner,Bangalore,Jayanagar,Mughlai,Bakery,600,3.7,847,True,False
+Golden Cafe,Hyderabad,Jubilee Hills,Mughlai,Fine Dining,400,4.1,134,False,True
+Royal Palace,Hyderabad,Ameerpet,Italian,Bakery,300,3.7,232,True,True
+Urban Garden,Ahmedabad,Navrangpura,Continental,Casual Dining,1000,4.2,201,True,False
+Golden Corner,Ahmedabad,Prahlad Nagar,Continental,Food Truck,800,3.9,237,True,False
+Star Kitchen,Surat,Citylight,Chinese,Casual Dining,1000,5.0,65,True,False
+Star Express,Pune,Aundh,Pizza,Cafe,800,3.6,29,True,False
+Urban House,Mumbai,Powai,North Indian,Fine Dining,700,4.4,87,False,True
+Classic House,Chennai,Velachery,Chinese,Food Truck,400,3.1,355,True,False
+Urban House,Bangalore,HSR Layout,Mughlai,Bar,400,3.3,627,True,False
+Desi Cafe,Chennai,Anna Nagar,Mughlai,Cafe,1200,4.8,78,True,False
+Masala Diner,Chennai,Adyar,Italian,Bar,700,4.2,888,True,True
+Star Hub,Mumbai,Worli,Chinese,Bar,800,4.0,364,True,False
+The Corner,Pune,Koregaon Park,Mughlai,Food Truck,500,5.0,629,False,False
+Royal Express,Bangalore,Jayanagar,North Indian,Fine Dining,500,3.7,273,True,False
+Golden House,Pune,Koregaon Park,Fast Food,Bakery,600,4.4,92,False,False
+Classic Garden,Kolkata,Behala,South Indian,Bakery,1500,4.4,342,False,True
+Star Express,Jaipur,Jagatpura,Chinese,Food Truck,600,4.7,53,True,False
+Desi Diner,Ahmedabad,Prahlad Nagar,South Indian,Bar,1200,3.0,341,True,False
+Urban Cafe,Pune,Aundh,Pizza,Bar,200,3.7,633,True,True
+City Grill,Pune,Kothrud,Bakery,Food Truck,500,3.9,477,False,False
+The Diner,Pune,Hinjewadi,Cafe,Delivery Only,700,4.7,652,True,True
+City Bites,Hyderabad,Banjara Hills,Bakery,Food Truck,200,4.0,175,True,True
+Royal Bites,Delhi,Lajpat Nagar,Mughlai,Casual Dining,150,4.4,514,True,False
+Green Cafe,Surat,Udhna,Chinese,Quick Bites,1500,3.0,451,True,False
+The Kitchen,Chennai,Egmore,Mughlai,Cafe,300,3.5,530,False,True
+Star Express,Pune,Baner,Biryani,Delivery Only,800,4.5,58,False,False
+Classic Corner,Jaipur,Mansarovar,Chinese,Delivery Only,1500,3.6,137,False,False
+Royal Express,Jaipur,Vaishali Nagar,Fast Food,Bakery,800,3.7,156,False,True
+The Hub,Pune,Baner,Pizza,Food Truck,300,4.7,167,True,True
+Fresh Express,Pune,Aundh,Fast Food,Delivery Only,1000,3.2,198,True,False
+Star House,Mumbai,Andheri,Pizza,Food Truck,1200,3.3,97,True,True
+Masala Point,Kolkata,Behala,Thai,Bar,700,2.9,42,True,True
+Desi Cafe,Kolkata,Alipore,Pizza,Fine Dining,500,4.7,309,True,False
+Star Grill,Surat,Athwa,Cafe,Food Truck,500,4.3,206,False,False
+Desi Express,Hyderabad,Madhapur,South Indian,Cafe,300,4.3,239,True,True
+Spice Kitchen,Ahmedabad,Bodakdev,Fast Food,Delivery Only,400,3.5,215,True,True
+Masala Express,Mumbai,Worli,Chinese,Quick Bites,500,2.9,280,True,True
+Green House,Mumbai,Colaba,Italian,Quick Bites,300,2.7,248,True,False
+Urban Bites,Chennai,T Nagar,Mughlai,Bakery,800,4.5,522,False,True
+Spice Cafe,Mumbai,Juhu,Fast Food,Bar,200,4.0,399,False,False
+Green Point,Kolkata,Park Street,North Indian,Quick Bites,400,4.2,103,True,False
+Fresh Corner,Hyderabad,Ameerpet,Mughlai,Quick Bites,1000,3.9,805,False,True
+Masala Hub,Chennai,Nungambakkam,Biryani,Cafe,1500,3.2,219,False,True
+Urban Kitchen,Delhi,Vasant Kunj,Fast Food,Delivery Only,1500,3.5,109,True,True
+The Diner,Hyderabad,Hitech City,South Indian,Fine Dining,1500,3.1,507,True,False
+Classic Point,Surat,Athwa,South Indian,Bar,400,3.0,252,True,True
+Fresh Bites,Surat,Udhna,Chinese,Bakery,200,4.3,397,True,True
+Spice Point,Surat,Citylight,Biryani,Casual Dining,150,2.8,115,True,False
+Desi House,Delhi,Karol Bagh,Chinese,Delivery Only,400,3.1,79,True,False
+Golden Kitchen,Hyderabad,Gachibowli,North Indian,Bar,600,3.6,362,False,True
+Green Garden,Ahmedabad,Prahlad Nagar,Thai,Food Truck,1000,3.8,390,False,False
+Star Diner,Jaipur,MI Road,Biryani,Bakery,800,2.9,53,True,False
+Urban Express,Jaipur,MI Road,Chinese,Delivery Only,500,2.7,1008,True,False
+Classic Cafe,Jaipur,Vaishali Nagar,Pizza,Cafe,150,4.0,218,False,False
+Fresh Hub,Delhi,Hauz Khas,Bakery,Bar,400,3.8,33,False,False
+Royal Bites,Surat,Citylight,Fast Food,Bakery,700,4.5,320,False,False
+Royal Express,Delhi,Hauz Khas,North Indian,Cafe,300,3.8,533,True,True
+Classic Point,Delhi,Saket,North Indian,Bar,1500,4.0,666,True,False
+Royal Kitchen,Chennai,T Nagar,North Indian,Bakery,400,3.3,303,False,False
+Star Point,Ahmedabad,Vastrapur,South Indian,Delivery Only,1500,3.3,178,True,False
+The Point,Pune,Koregaon Park,Cafe,Casual Dining,1200,3.0,474,True,False
+Masala Cafe,Chennai,Nungambakkam,South Indian,Fine Dining,1000,3.3,116,True,True
+Classic Palace,Kolkata,Salt Lake,Italian,Fine Dining,1000,3.5,350,False,True
+Urban Palace,Jaipur,Malviya Nagar,Cafe,Bar,200,4.4,50,False,False
+Star House,Kolkata,Behala,South Indian,Cafe,300,3.2,285,False,False
+Urban House,Bangalore,HSR Layout,Thai,Delivery Only,600,5.0,75,True,False
+Star Cafe,Kolkata,Ballygunge,Cafe,Bakery,1200,4.1,93,True,False
+City Kitchen,Jaipur,Jagatpura,Cafe,Food Truck,600,3.9,50,True,False
+The Grill,Mumbai,Andheri,Fast Food,Casual Dining,1000,3.7,300,True,False
+Star Garden,Hyderabad,Madhapur,Biryani,Casual Dining,500,3.6,257,False,False
+Spice Grill,Bangalore,Whitefield,South Indian,Casual Dining,800,3.4,290,True,True
+Classic Corner,Surat,Citylight,Italian,Fine Dining,500,2.9,226,True,True
+Fresh Point,Hyderabad,Ameerpet,Cafe,Quick Bites,600,3.2,187,True,True
+City Bites,Surat,Adajan,South Indian,Food Truck,150,4.7,399,False,False
+Masala Palace,Pune,Viman Nagar,Biryani,Bar,700,4.0,116,True,True
+The House,Mumbai,Powai,Bakery,Bar,150,4.7,44,True,False
+Spice Kitchen,Surat,Udhna,Chinese,Bakery,1000,3.4,97,False,True
+City Diner,Kolkata,Salt Lake,Mughlai,Quick Bites,400,3.1,151,True,False
+Star Corner,Pune,Aundh,South Indian,Delivery Only,1200,3.7,41,False,True
+Star Cafe,Delhi,Karol Bagh,Pizza,Bar,300,3.2,503,True,False
+Star Cafe,Kolkata,Salt Lake,Bakery,Fine Dining,1000,3.8,656,False,False
+Royal Bites,Delhi,Vasant Kunj,Fast Food,Bar,600,2.8,335,False,False
+Urban Garden,Kolkata,Behala,Pizza,Bakery,600,2.5,141,True,False
+Classic Diner,Mumbai,Colaba,Fast Food,Cafe,600,3.9,352,False,False
+Masala Bites,Mumbai,Bandra,Italian,Fine Dining,1500,4.7,207,True,True
+Masala Bites,Mumbai,Juhu,Italian,Cafe,500,4.0,38,True,False
+Star Cafe,Ahmedabad,Prahlad Nagar,Mughlai,Casual Dining,600,4.0,77,True,False
+Masala Diner,Jaipur,Jagatpura,Thai,Food Truck,1000,3.7,371,True,False
+Golden Cafe,Mumbai,Worli,Pizza,Casual Dining,500,3.8,50,True,True
+Royal Corner,Surat,Udhna,Fast Food,Casual Dining,800,2.9,199,False,True
+Desi Corner,Chennai,T Nagar,Bakery,Bakery,200,3.3,348,True,False
+Star Bites,Kolkata,Salt Lake,Thai,Quick Bites,600,4.4,496,True,False
+The Cafe,Hyderabad,Madhapur,Thai,Delivery Only,1000,3.0,1487,False,True
+The House,Chennai,Egmore,Biryani,Delivery Only,700,3.5,805,False,True
+The Palace,Pune,Aundh,Biryani,Food Truck,400,4.4,240,False,False
+City Palace,Kolkata,Salt Lake,North Indian,Food Truck,400,3.8,313,True,False
+Desi Palace,Delhi,Hauz Khas,Cafe,Bar,1000,3.8,60,False,False
+Urban Express,Kolkata,Alipore,Italian,Cafe,700,3.5,544,True,False
+Green Diner,Bangalore,Whitefield,Italian,Cafe,1200,4.1,31,False,False
+Spice House,Jaipur,MI Road,Chinese,Bar,300,4.3,128,False,False
+Masala Kitchen,Jaipur,Vaishali Nagar,Thai,Quick Bites,300,3.2,47,True,True
+Masala Grill,Kolkata,Salt Lake,Pizza,Food Truck,800,2.9,849,False,False
+Classic Grill,Hyderabad,Madhapur,South Indian,Cafe,300,2.6,171,True,False
+Desi Kitchen,Surat,Pal,Continental,Fine Dining,1200,4.0,197,True,True
+Fresh Point,Delhi,Vasant Kunj,Cafe,Delivery Only,300,3.9,775,False,False
+Spice Cafe,Pune,Baner,Chinese,Bar,800,5.0,226,True,True
+Masala Palace,Mumbai,Andheri,Pizza,Casual Dining,500,3.7,163,True,True
+Masala House,Hyderabad,Gachibowli,South Indian,Cafe,800,3.6,651,False,False
+City Point,Hyderabad,Hitech City,Pizza,Bar,150,3.9,488,False,False
+Fresh Kitchen,Kolkata,Salt Lake,Continental,Casual Dining,1000,3.9,129,True,False
+Star Palace,Jaipur,MI Road,Thai,Bar,150,3.6,77,False,False
+Fresh Diner,Hyderabad,Gachibowli,Fast Food,Delivery Only,700,3.2,376,True,False
+Desi Express,Chennai,Anna Nagar,Continental,Casual Dining,1000,3.7,327,True,False
+Spice Corner,Jaipur,Malviya Nagar,South Indian,Cafe,1200,3.7,538,False,False
+Masala Cafe,Pune,Kothrud,Mughlai,Casual Dining,300,3.7,299,True,False
+Masala Point,Delhi,Connaught Place,Fast Food,Bakery,1500,4.2,454,False,True
+Star Point,Delhi,Karol Bagh,South Indian,Delivery Only,1500,3.7,172,True,True
+The Diner,Jaipur,Vaishali Nagar,Continental,Cafe,700,2.9,67,False,False
+Masala Kitchen,Surat,Athwa,Bakery,Cafe,300,3.3,27,True,True
+Royal Diner,Chennai,T Nagar,Fast Food,Delivery Only,500,3.6,63,False,True
+Fresh Hub,Mumbai,Bandra,Continental,Food Truck,150,3.7,1032,True,False
+Fresh Express,Surat,Athwa,Mughlai,Fine Dining,400,4.0,189,False,False
+Classic Palace,Ahmedabad,Bodakdev,South Indian,Casual Dining,400,3.7,193,False,False
+Urban Kitchen,Hyderabad,Jubilee Hills,North Indian,Cafe,300,2.5,53,True,False
+Royal Corner,Mumbai,Andheri,Bakery,Food Truck,600,3.0,309,True,True
+Masala Garden,Bangalore,JP Nagar,Bakery,Food Truck,1200,4.1,335,False,False
+Royal Grill,Jaipur,Vaishali Nagar,Chinese,Delivery Only,1200,3.6,37,True,True
+Golden Express,Pune,Baner,Pizza,Quick Bites,700,4.6,1601,False,True
+Star Cafe,Delhi,Vasant Kunj,Cafe,Food Truck,600,3.8,1254,False,False
+Desi Hub,Hyderabad,Banjara Hills,Continental,Casual Dining,200,3.5,102,False,False
+Golden Hub,Ahmedabad,Bodakdev,Cafe,Food Truck,700,3.3,373,False,False
+Star Point,Surat,Udhna,Biryani,Cafe,1200,3.5,39,False,False
+Golden Cafe,Ahmedabad,Satellite,Mughlai,Cafe,1200,3.8,524,True,False
+Green Garden,Delhi,Karol Bagh,North Indian,Delivery Only,1500,3.7,306,True,False
+Green Kitchen,Kolkata,Behala,North Indian,Bakery,600,4.3,244,False,False
+Golden Hub,Hyderabad,Madhapur,Cafe,Food Truck,500,2.8,186,True,False
+City Point,Pune,Viman Nagar,North Indian,Quick Bites,1500,2.9,157,True,False
+Desi Express,Surat,Athwa,North Indian,Cafe,400,3.6,180,True,False
+Fresh Hub,Mumbai,Juhu,Bakery,Cafe,800,4.0,459,True,False
+Masala Palace,Ahmedabad,Navrangpura,Pizza,Casual Dining,1000,4.2,23,True,False
+Urban House,Jaipur,MI Road,Thai,Casual Dining,400,3.4,25,False,False
+Star Diner,Bangalore,JP Nagar,Fast Food,Casual Dining,600,2.1,110,True,False
+Masala House,Surat,Udhna,Pizza,Cafe,1200,3.4,249,True,False
+Urban Express,Mumbai,Juhu,Fast Food,Bar,200,3.9,92,True,True
+The Cafe,Hyderabad,Banjara Hills,Thai,Food Truck,300,3.7,54,True,False
+Green House,Ahmedabad,Vastrapur,Thai,Casual Dining,800,4.0,258,False,True
+Desi Diner,Jaipur,C-Scheme,Fast Food,Bakery,300,4.4,50,True,False
+Golden Kitchen,Mumbai,Worli,Mughlai,Bar,1000,3.6,220,True,True
+Star Palace,Surat,Udhna,South Indian,Bakery,800,3.4,421,True,True
+Green Cafe,Chennai,Velachery,North Indian,Food Truck,1500,3.2,213,True,False
+Golden Diner,Chennai,T Nagar,Thai,Bakery,800,2.9,204,False,True
+Royal Cafe,Chennai,Nungambakkam,South Indian,Casual Dining,1200,2.7,481,False,False
+Golden Garden,Pune,Baner,Thai,Bakery,500,3.3,369,True,False
+Fresh Kitchen,Bangalore,Indiranagar,South Indian,Food Truck,1200,4.3,192,True,False
+Royal Corner,Mumbai,Colaba,Mughlai,Casual Dining,200,4.1,31,True,True
+Urban Cafe,Bangalore,Jayanagar,Cafe,Delivery Only,1200,3.4,716,True,False
+Masala Express,Jaipur,MI Road,South Indian,Delivery Only,1200,5.0,343,True,True
+Spice Garden,Ahmedabad,Navrangpura,Fast Food,Delivery Only,800,3.3,696,True,True
+Fresh Express,Pune,Koregaon Park,Pizza,Cafe,1500,4.5,40,True,False
+Spice Grill,Delhi,Lajpat Nagar,Mughlai,Quick Bites,600,4.6,239,True,False
+Masala Bites,Surat,Pal,Continental,Cafe,1000,4.0,235,True,False
+City Garden,Jaipur,Malviya Nagar,Bakery,Quick Bites,500,3.3,362,False,False
+City Bites,Hyderabad,Hitech City,Continental,Fine Dining,1000,3.5,42,True,False
+Star Point,Hyderabad,Jubilee Hills,Cafe,Bar,700,3.8,23,False,False
+Classic Garden,Bangalore,HSR Layout,Bakery,Quick Bites,1200,2.9,149,True,True
+City Bites,Pune,Viman Nagar,Thai,Quick Bites,800,3.1,467,True,False
+Desi Kitchen,Delhi,Connaught Place,Bakery,Bar,600,3.1,77,True,False
+Fresh Hub,Hyderabad,Hitech City,Chinese,Casual Dining,300,4.0,51,False,True
+Urban Grill,Kolkata,Alipore,Continental,Delivery Only,400,4.4,112,True,False
+Classic Hub,Chennai,Adyar,Pizza,Bakery,200,4.1,26,False,True
+The Point,Bangalore,JP Nagar,Fast Food,Casual Dining,600,4.3,313,False,True
+Masala Garden,Pune,Kothrud,South Indian,Food Truck,150,3.2,164,True,False
+Star Cafe,Pune,Hinjewadi,Cafe,Bar,700,3.5,306,True,False
+Urban Corner,Bangalore,Indiranagar,Mughlai,Cafe,400,3.5,467,False,False
+Desi Kitchen,Chennai,T Nagar,Bakery,Cafe,300,4.0,32,True,True
+Desi Corner,Ahmedabad,Vastrapur,Bakery,Bar,300,5.0,1057,True,True
+Star Express,Surat,Athwa,Pizza,Cafe,800,3.3,1193,False,False
+Classic Express,Pune,Hinjewadi,Italian,Cafe,700,4.3,296,False,True
+Urban Kitchen,Hyderabad,Banjara Hills,Cafe,Food Truck,700,4.6,521,False,False
+Masala Bites,Surat,Vesu,Mughlai,Bakery,200,4.0,340,False,False
+Classic Bites,Jaipur,C-Scheme,Fast Food,Delivery Only,1000,3.5,809,True,False
+Classic Grill,Ahmedabad,Bodakdev,Bakery,Quick Bites,1500,3.2,96,False,False
+Fresh Garden,Mumbai,Worli,Biryani,Casual Dining,800,3.1,193,True,False
+The Point,Pune,Viman Nagar,Pizza,Bakery,500,2.5,304,True,True
+Classic Diner,Chennai,Nungambakkam,Cafe,Food Truck,150,3.6,673,False,False
+Fresh Bites,Mumbai,Andheri,Bakery,Food Truck,1200,3.5,331,True,False
+Golden Grill,Jaipur,Vaishali Nagar,South Indian,Food Truck,500,4.2,612,True,False
+Masala Diner,Mumbai,Worli,Cafe,Quick Bites,1200,3.4,582,True,False
+Fresh Diner,Ahmedabad,Bodakdev,Biryani,Cafe,500,3.6,442,False,True
+Fresh Corner,Mumbai,Colaba,Biryani,Quick Bites,300,3.9,205,False,True
+Classic Point,Hyderabad,Hitech City,Bakery,Delivery Only,1500,4.0,469,True,True
+Fresh Corner,Mumbai,Colaba,Bakery,Food Truck,200,4.1,340,True,True
+City Express,Chennai,Velachery,Mughlai,Fine Dining,700,3.8,1273,False,False
+City Palace,Bangalore,Whitefield,Thai,Bar,150,2.9,851,True,False
+Urban Corner,Jaipur,Mansarovar,Bakery,Casual Dining,200,3.9,530,False,False
+Desi Garden,Chennai,Adyar,Biryani,Food Truck,500,3.3,92,True,False
+Star House,Ahmedabad,CG Road,Bakery,Fine Dining,1500,4.4,415,False,True
+The Corner,Bangalore,Koramangala,Biryani,Casual Dining,1500,3.7,254,True,True
+Golden Grill,Jaipur,C-Scheme,South Indian,Delivery Only,600,3.8,125,True,False
+Green Garden,Mumbai,Worli,North Indian,Quick Bites,150,5.0,269,False,False
+City Palace,Delhi,Vasant Kunj,Cafe,Quick Bites,200,4.2,323,False,True
+Fresh Palace,Surat,Adajan,Chinese,Quick Bites,300,3.9,449,True,False
+Spice Bites,Ahmedabad,Navrangpura,Fast Food,Bar,1500,3.6,22,True,False
+Golden Diner,Mumbai,Colaba,Pizza,Bar,600,3.0,104,True,False
+Desi Express,Delhi,Connaught Place,Mughlai,Fine Dining,1200,3.6,502,True,True
+Royal Express,Bangalore,Jayanagar,Thai,Bar,400,3.2,88,False,False
+Masala Grill,Chennai,Adyar,South Indian,Casual Dining,200,4.7,307,True,False
+The Palace,Mumbai,Colaba,Mughlai,Cafe,1500,3.9,82,False,True
+Star Point,Chennai,Adyar,Chinese,Bakery,700,4.4,262,False,True
+The Corner,Ahmedabad,CG Road,Pizza,Bar,200,3.3,21,False,True
+City Kitchen,Ahmedabad,CG Road,South Indian,Bakery,600,3.2,971,False,False
+Desi Cafe,Delhi,Hauz Khas,Biryani,Bakery,200,4.1,157,True,False
+Masala Corner,Jaipur,MI Road,North Indian,Bar,1500,3.2,129,True,False
+Green Diner,Pune,Koregaon Park,Mughlai,Quick Bites,1500,3.4,647,True,False
+Star Palace,Hyderabad,Hitech City,North Indian,Fine Dining,800,4.7,671,True,True
+The House,Ahmedabad,CG Road,Thai,Delivery Only,150,3.5,289,True,False
+Star Express,Mumbai,Worli,Pizza,Quick Bites,400,2.8,376,False,False
+Spice Express,Jaipur,Jagatpura,Chinese,Fine Dining,200,2.6,20,True,False
+Spice Kitchen,Mumbai,Andheri,Mughlai,Casual Dining,400,2.8,494,False,False
+Classic Bites,Mumbai,Bandra,Fast Food,Quick Bites,800,4.5,49,False,True
+Urban Point,Delhi,Vasant Kunj,Mughlai,Fine Dining,200,3.4,328,True,False
+Spice House,Kolkata,Salt Lake,Biryani,Quick Bites,1500,5.0,40,False,False
+Golden Diner,Mumbai,Colaba,Continental,Cafe,600,4.6,266,True,True
+Green Garden,Bangalore,Koramangala,Cafe,Bakery,1000,4.9,297,True,False
+Royal Kitchen,Bangalore,Koramangala,South Indian,Bar,300,4.3,114,True,False
+Masala Diner,Bangalore,Indiranagar,South Indian,Food Truck,700,4.1,542,False,False
+Green Diner,Bangalore,JP Nagar,Bakery,Food Truck,1000,3.2,38,True,False
+Desi Grill,Mumbai,Juhu,Continental,Cafe,800,3.7,142,False,True
+Royal Garden,Kolkata,New Town,North Indian,Fine Dining,400,4.1,486,True,False
+Green Grill,Jaipur,MI Road,Thai,Fine Dining,800,4.3,238,False,False
+Spice Diner,Hyderabad,Ameerpet,South Indian,Cafe,1500,3.0,139,True,False
+Golden House,Mumbai,Powai,North Indian,Bakery,500,3.6,190,True,False
+Spice Kitchen,Ahmedabad,Vastrapur,North Indian,Quick Bites,150,3.7,293,False,True
+Classic Garden,Jaipur,Vaishali Nagar,South Indian,Quick Bites,400,3.6,419,False,False
+Green Bites,Kolkata,Salt Lake,Italian,Bakery,400,3.1,323,True,False
+Classic Express,Kolkata,Park Street,Italian,Bar,400,4.8,482,True,False
+City House,Kolkata,Salt Lake,Chinese,Fine Dining,1200,3.6,569,True,True
+Green House,Ahmedabad,Prahlad Nagar,Cafe,Fine Dining,1500,3.1,165,True,False
+Fresh Express,Mumbai,Colaba,Cafe,Casual Dining,500,4.8,81,True,True
+Desi Garden,Bangalore,Indiranagar,Biryani,Fine Dining,500,4.6,154,False,True
+Fresh Cafe,Surat,Citylight,Thai,Fine Dining,200,3.8,126,True,False
+Masala Cafe,Ahmedabad,Prahlad Nagar,Mughlai,Food Truck,150,2.6,867,False,False
+The Corner,Pune,Koregaon Park,Pizza,Fine Dining,1200,3.4,638,True,False
+Fresh Point,Mumbai,Bandra,Mughlai,Casual Dining,700,2.7,573,False,False
+Masala Point,Ahmedabad,Vastrapur,Mughlai,Fine Dining,200,4.0,203,False,True
+Royal Kitchen,Hyderabad,Gachibowli,Chinese,Bakery,500,3.4,217,True,False
+The Express,Chennai,Adyar,Chinese,Delivery Only,1200,3.7,192,False,False
+Fresh Point,Bangalore,Jayanagar,Cafe,Bar,300,4.8,412,True,False
+Star Kitchen,Mumbai,Juhu,Bakery,Quick Bites,700,3.3,302,False,False
+Urban Point,Kolkata,Park Street,Fast Food,Fine Dining,1500,4.0,63,True,False
+Urban Express,Jaipur,Mansarovar,Bakery,Bakery,150,4.2,961,True,False
+Masala Bites,Mumbai,Powai,Biryani,Bakery,300,4.4,41,False,False
+Desi Express,Hyderabad,Ameerpet,Chinese,Bakery,400,3.6,111,False,True
+Golden Hub,Surat,Udhna,Cafe,Fine Dining,400,3.6,105,True,False
+Fresh Express,Kolkata,Alipore,Fast Food,Casual Dining,200,3.6,115,True,False
+Golden Express,Jaipur,Mansarovar,South Indian,Delivery Only,1000,3.9,447,False,False
+Royal Corner,Pune,Baner,Bakery,Quick Bites,400,4.6,40,True,True
+Masala Diner,Chennai,Adyar,South Indian,Quick Bites,300,3.5,220,True,True
+Star Diner,Bangalore,HSR Layout,Italian,Casual Dining,500,2.2,148,True,False
+Green Bites,Pune,Koregaon Park,Pizza,Delivery Only,1500,4.2,710,True,False
+Desi Palace,Hyderabad,Hitech City,Thai,Bakery,700,3.7,848,False,False
+Spice Grill,Ahmedabad,Prahlad Nagar,Continental,Delivery Only,800,4.0,36,True,False
+Spice House,Chennai,Velachery,Italian,Delivery Only,600,2.8,413,True,True
+Spice Point,Ahmedabad,CG Road,Chinese,Cafe,1000,3.4,1213,True,True
+Classic Diner,Bangalore,HSR Layout,Chinese,Fine Dining,200,4.2,86,True,False
+The Palace,Chennai,Velachery,Biryani,Cafe,400,2.9,269,False,False
+Star Grill,Pune,Koregaon Park,Chinese,Bakery,800,4.0,301,False,True
+Spice Kitchen,Mumbai,Worli,Pizza,Delivery Only,300,3.7,149,True,False
+Fresh Grill,Jaipur,Mansarovar,Thai,Bakery,1500,3.3,590,False,False
+Masala Express,Bangalore,Koramangala,Continental,Delivery Only,600,3.2,267,False,True
+Classic Cafe,Bangalore,HSR Layout,Bakery,Quick Bites,500,3.1,610,True,False
+Green Garden,Pune,Viman Nagar,South Indian,Bakery,150,3.7,404,False,False
+Fresh Palace,Hyderabad,Ameerpet,Fast Food,Fine Dining,150,3.8,255,True,False
+Classic Garden,Delhi,Saket,Thai,Bar,400,3.5,45,True,False
+City House,Mumbai,Colaba,Bakery,Bakery,700,3.1,74,True,False
+Fresh Hub,Pune,Koregaon Park,North Indian,Food Truck,600,1.9,893,True,False
+Spice Point,Hyderabad,Gachibowli,Cafe,Delivery Only,700,4.0,206,True,False
+Fresh Hub,Kolkata,New Town,Chinese,Quick Bites,300,4.2,179,True,False
+Desi Grill,Delhi,Karol Bagh,Continental,Bar,200,4.1,39,True,False
+Spice Corner,Bangalore,Whitefield,Thai,Delivery Only,1200,4.9,235,True,True
+Fresh Hub,Jaipur,Jagatpura,Mughlai,Casual Dining,500,3.6,36,False,False
+Golden Palace,Ahmedabad,CG Road,Italian,Casual Dining,150,4.5,482,True,False
+Masala Palace,Ahmedabad,Prahlad Nagar,South Indian,Food Truck,700,3.3,73,True,False
+Masala House,Mumbai,Powai,South Indian,Food Truck,800,3.2,140,True,False
+Fresh Point,Ahmedabad,Satellite,Continental,Bar,500,3.8,88,False,False
+The Diner,Pune,Aundh,Thai,Casual Dining,500,4.7,650,True,False
+Golden House,Ahmedabad,Vastrapur,Cafe,Cafe,600,3.5,1279,True,True
+Royal Hub,Pune,Baner,North Indian,Food Truck,500,2.8,463,False,False
+Desi Grill,Bangalore,Whitefield,South Indian,Cafe,1000,4.2,252,True,False
+Star Grill,Pune,Aundh,South Indian,Bakery,300,3.7,226,True,True
+Spice Hub,Ahmedabad,Prahlad Nagar,Pizza,Bakery,300,3.9,537,True,True
+Royal Diner,Hyderabad,Banjara Hills,Thai,Quick Bites,700,3.2,163,True,True
+Classic Hub,Ahmedabad,Navrangpura,Biryani,Food Truck,600,3.8,121,True,False
+Green Diner,Bangalore,Jayanagar,Cafe,Food Truck,150,2.8,492,False,True
+Spice Bites,Bangalore,HSR Layout,Cafe,Fine Dining,500,4.8,499,True,True
+Green Bites,Delhi,Connaught Place,South Indian,Casual Dining,800,4.3,171,True,True
+The Bites,Jaipur,Vaishali Nagar,Continental,Casual Dining,800,3.7,71,True,False
+Green Diner,Mumbai,Worli,South Indian,Quick Bites,1200,4.2,377,True,False
+Classic House,Pune,Aundh,North Indian,Quick Bites,300,3.3,603,False,False
+Royal Garden,Bangalore,Koramangala,Thai,Fine Dining,1000,4.3,729,False,True
+The Point,Jaipur,MI Road,Italian,Fine Dining,500,3.5,81,True,False
+Spice Express,Hyderabad,Ameerpet,Thai,Delivery Only,600,3.5,693,False,False
+Star Cafe,Delhi,Karol Bagh,Chinese,Bakery,700,3.1,194,True,True
+Spice Express,Delhi,Lajpat Nagar,Biryani,Quick Bites,800,4.0,306,True,False
+Royal Corner,Chennai,Velachery,Thai,Casual Dining,200,3.7,1044,True,False
+Star Corner,Ahmedabad,Navrangpura,Continental,Food Truck,1500,4.5,182,True,True
+Spice Kitchen,Kolkata,Behala,Italian,Quick Bites,800,3.1,660,False,False
+Desi Palace,Ahmedabad,Satellite,Bakery,Quick Bites,700,4.0,187,True,False
+Royal Point,Delhi,Hauz Khas,Chinese,Bar,700,4.4,401,False,False
+City Bites,Delhi,Hauz Khas,Biryani,Fine Dining,600,5.0,682,True,False
+Classic Grill,Kolkata,Behala,Cafe,Delivery Only,500,3.8,82,False,False
+Fresh Hub,Kolkata,New Town,Biryani,Delivery Only,1500,3.5,605,False,False
+Fresh Cafe,Bangalore,Jayanagar,Mughlai,Quick Bites,200,3.8,391,True,False
+Desi Kitchen,Bangalore,Indiranagar,North Indian,Quick Bites,150,4.5,133,True,False
+Classic Bites,Kolkata,Park Street,Continental,Bakery,300,4.5,204,True,False
+Fresh Express,Jaipur,Mansarovar,Mughlai,Delivery Only,400,3.6,152,True,False
+The Corner,Chennai,Anna Nagar,Thai,Bakery,1000,4.5,142,False,True
+The Kitchen,Kolkata,Salt Lake,Mughlai,Bakery,700,3.7,77,True,False
+Spice Grill,Jaipur,Jagatpura,Bakery,Food Truck,300,4.2,51,True,False
+Desi Hub,Kolkata,Behala,Mughlai,Quick Bites,1200,4.0,102,False,False
+Star Kitchen,Jaipur,Malviya Nagar,Continental,Delivery Only,800,3.5,199,False,True
+Golden House,Chennai,Anna Nagar,Mughlai,Bar,1200,3.1,434,False,False
+Masala Garden,Mumbai,Bandra,Continental,Casual Dining,300,4.4,150,True,False
+City House,Pune,Koregaon Park,Pizza,Quick Bites,700,4.6,572,True,False
+Royal Point,Hyderabad,Banjara Hills,Italian,Fine Dining,1500,3.9,321,True,False
+Urban Kitchen,Chennai,Adyar,South Indian,Bakery,300,3.7,60,True,False
+Fresh Garden,Kolkata,Park Street,Continental,Bar,500,3.0,367,True,False
+Fresh Bites,Pune,Hinjewadi,Pizza,Bar,600,4.4,41,False,True
+Spice Garden,Hyderabad,Hitech City,Biryani,Delivery Only,1000,3.9,97,False,False
+Star Cafe,Pune,Aundh,Pizza,Fine Dining,800,3.5,564,False,True
+Classic Point,Chennai,Anna Nagar,North Indian,Food Truck,1200,4.2,375,True,True
+Star Express,Surat,Athwa,South Indian,Bakery,500,2.9,235,True,False
+Golden Corner,Hyderabad,Ameerpet,Biryani,Quick Bites,1500,3.1,30,True,False
+Classic Hub,Jaipur,Malviya Nagar,Biryani,Fine Dining,700,3.3,128,True,False
+Spice Garden,Jaipur,Malviya Nagar,Chinese,Casual Dining,1500,4.0,634,False,False
+Classic Corner,Hyderabad,Madhapur,Bakery,Delivery Only,500,3.8,455,False,False
+Green Diner,Mumbai,Worli,Thai,Fine Dining,600,4.1,110,True,True
+Green Corner,Chennai,Velachery,Pizza,Bar,600,4.4,733,True,False
+Green Corner,Chennai,T Nagar,Bakery,Cafe,500,4.1,55,False,False
+Fresh Express,Delhi,Saket,Chinese,Fine Dining,150,4.8,197,True,False
+Spice Kitchen,Kolkata,New Town,Pizza,Casual Dining,400,4.4,257,True,False
+Fresh Kitchen,Chennai,Anna Nagar,Bakery,Cafe,1500,3.6,163,True,False
+Desi Palace,Delhi,Connaught Place,Biryani,Food Truck,200,3.4,424,True,False
+Masala Hub,Kolkata,Park Street,Cafe,Cafe,400,3.6,770,True,False
+Classic Bites,Jaipur,Vaishali Nagar,Bakery,Food Truck,800,4.1,123,True,True
+Spice Bites,Pune,Baner,Continental,Bar,400,3.4,744,True,True
+The Express,Hyderabad,Madhapur,Fast Food,Delivery Only,700,4.1,25,True,False
+Fresh Palace,Pune,Baner,Cafe,Quick Bites,600,4.1,1007,False,False
+Golden Kitchen,Chennai,Egmore,Chinese,Bakery,800,3.1,550,False,False
+Star Corner,Surat,Pal,North Indian,Casual Dining,1500,4.4,119,True,False
+City Kitchen,Pune,Kothrud,Bakery,Quick Bites,1000,3.9,50,True,False
+Spice Express,Chennai,Egmore,Fast Food,Quick Bites,400,4.8,103,True,True
+Fresh Express,Pune,Hinjewadi,Bakery,Bar,150,3.7,127,True,True
+Golden Hub,Kolkata,Park Street,Biryani,Bar,200,3.5,293,True,False
+The Palace,Pune,Hinjewadi,Pizza,Bakery,800,3.1,427,False,True
+City Cafe,Bangalore,Jayanagar,Bakery,Delivery Only,1500,3.1,34,True,True
+Star Point,Chennai,Egmore,Biryani,Quick Bites,200,4.3,688,True,True
+Masala Diner,Bangalore,Whitefield,Continental,Bar,600,4.7,81,True,False
+City House,Bangalore,Indiranagar,Bakery,Bakery,500,3.6,494,True,True
+Desi Garden,Kolkata,Behala,Pizza,Fine Dining,150,3.6,30,True,False
+Spice Kitchen,Hyderabad,Gachibowli,South Indian,Delivery Only,400,3.7,39,True,False
+Spice Garden,Surat,Adajan,Pizza,Food Truck,300,4.4,554,True,False
+Royal Cafe,Mumbai,Worli,Cafe,Bar,800,3.1,49,False,False
+City Diner,Hyderabad,Gachibowli,Italian,Food Truck,500,3.8,741,False,False
+Green Corner,Hyderabad,Jubilee Hills,Continental,Fine Dining,500,4.3,653,False,False
+Classic Express,Kolkata,Salt Lake,Chinese,Casual Dining,500,4.0,274,True,True
+Spice House,Pune,Hinjewadi,Continental,Delivery Only,200,2.1,134,True,False
+Masala Garden,Kolkata,New Town,Bakery,Fine Dining,700,4.1,191,False,False
+Fresh House,Delhi,Saket,South Indian,Casual Dining,150,4.0,689,True,True
+Classic Corner,Surat,Pal,Cafe,Casual Dining,150,4.5,195,True,False
+Classic Diner,Kolkata,New Town,Bakery,Bakery,300,4.7,288,False,True
+Royal House,Bangalore,Jayanagar,Thai,Delivery Only,600,4.5,383,True,True
+The Diner,Jaipur,Malviya Nagar,Pizza,Cafe,500,3.7,53,True,False
+Classic Grill,Chennai,Nungambakkam,Cafe,Bakery,700,2.7,165,True,False
+Spice Hub,Pune,Hinjewadi,Pizza,Cafe,600,5.0,921,False,False
+Spice Kitchen,Ahmedabad,Vastrapur,North Indian,Fine Dining,300,3.6,295,True,True
+The Express,Chennai,Velachery,Chinese,Delivery Only,700,3.7,321,True,False
+Spice Bites,Jaipur,Vaishali Nagar,Mughlai,Delivery Only,800,4.7,42,True,False
+Star Grill,Delhi,Saket,Italian,Food Truck,300,3.3,211,True,False
+City Bites,Surat,Vesu,Italian,Casual Dining,1000,2.9,34,False,True
+Desi Palace,Ahmedabad,Satellite,Bakery,Quick Bites,600,3.4,1087,True,False
+Royal Express,Kolkata,Behala,Biryani,Quick Bites,600,3.3,140,True,True
+Urban Kitchen,Ahmedabad,CG Road,Mughlai,Food Truck,1200,2.9,303,False,True
+The Palace,Surat,Pal,Mughlai,Bakery,1200,3.7,118,True,True
+Royal Corner,Pune,Aundh,North Indian,Quick Bites,1000,3.7,21,False,False
+Spice Corner,Bangalore,HSR Layout,Italian,Bar,200,2.8,22,True,True
+City Point,Chennai,Velachery,Bakery,Cafe,200,3.5,506,True,False
+Star Cafe,Surat,Athwa,Chinese,Bakery,1500,3.2,274,True,False
+City Bites,Ahmedabad,Vastrapur,Pizza,Delivery Only,500,2.6,825,False,False
+Royal Kitchen,Pune,Viman Nagar,Continental,Cafe,700,3.8,171,False,False
+Spice Express,Pune,Viman Nagar,Mughlai,Fine Dining,1500,3.8,56,False,False
+Fresh Grill,Jaipur,C-Scheme,South Indian,Food Truck,800,3.2,147,True,True
+Golden Garden,Bangalore,Koramangala,Bakery,Food Truck,400,4.3,224,False,False
+City Corner,Jaipur,MI Road,South Indian,Casual Dining,1000,3.7,383,True,False
+Royal Hub,Ahmedabad,Satellite,Bakery,Food Truck,600,3.3,184,True,False
+The Bites,Delhi,Karol Bagh,Cafe,Delivery Only,300,2.8,178,True,False
+Golden House,Chennai,T Nagar,Biryani,Delivery Only,1500,3.9,300,True,False
+Royal Corner,Hyderabad,Madhapur,Chinese,Quick Bites,1200,4.0,131,True,False
+Desi Express,Mumbai,Colaba,North Indian,Bar,200,3.4,109,True,True
+Urban Point,Kolkata,Behala,Bakery,Delivery Only,500,3.8,38,False,False
+Green Bites,Kolkata,Park Street,Fast Food,Quick Bites,300,4.7,56,True,True
+Desi Cafe,Hyderabad,Gachibowli,North Indian,Fine Dining,800,4.2,165,False,True
+Fresh Corner,Jaipur,MI Road,Italian,Quick Bites,500,2.4,58,True,True
+The Express,Delhi,Saket,Chinese,Cafe,800,3.3,182,True,False
+Urban Kitchen,Hyderabad,Banjara Hills,Italian,Food Truck,1200,3.6,45,True,True
+Star Grill,Kolkata,Park Street,Pizza,Delivery Only,1200,3.7,151,False,False
+Classic Palace,Ahmedabad,Vastrapur,Pizza,Delivery Only,1000,3.8,360,False,False
+Classic House,Hyderabad,Madhapur,Cafe,Casual Dining,1000,4.0,154,True,False
+Classic Palace,Delhi,Lajpat Nagar,Fast Food,Bar,800,3.6,323,True,False
+Masala Cafe,Ahmedabad,Vastrapur,Cafe,Bar,150,3.7,753,True,False
+Desi House,Pune,Viman Nagar,Mughlai,Fine Dining,1000,4.3,406,True,False
+Desi Point,Ahmedabad,Navrangpura,Chinese,Food Truck,700,3.9,58,True,False
+Royal Palace,Ahmedabad,Vastrapur,Chinese,Fine Dining,500,3.0,23,False,False
+Royal Corner,Bangalore,HSR Layout,Chinese,Fine Dining,300,3.8,184,False,False
+Urban Grill,Chennai,Velachery,Italian,Fine Dining,1000,3.6,278,True,True
+Royal Garden,Bangalore,Indiranagar,Chinese,Casual Dining,200,2.6,33,True,False
+Urban Kitchen,Delhi,Saket,Thai,Fine Dining,800,3.8,146,True,False
+Royal Bites,Chennai,Nungambakkam,Chinese,Quick Bites,150,3.1,411,True,False
+Desi Bites,Surat,Vesu,South Indian,Casual Dining,1000,4.3,373,True,True
+Masala Bites,Pune,Baner,Chinese,Food Truck,800,4.0,188,False,False
+City Kitchen,Pune,Baner,Biryani,Cafe,200,3.0,129,True,False
+Golden House,Ahmedabad,CG Road,Biryani,Food Truck,1000,4.3,486,True,True
+Green Diner,Kolkata,Ballygunge,Biryani,Fine Dining,300,4.5,538,False,False
+The Express,Kolkata,Salt Lake,Pizza,Delivery Only,1000,3.5,604,False,False
+City Diner,Mumbai,Colaba,Cafe,Quick Bites,200,3.6,135,True,False
+Classic Kitchen,Mumbai,Worli,Pizza,Casual Dining,1500,4.2,281,False,True
+Star Grill,Jaipur,Jagatpura,Fast Food,Bar,700,4.5,386,False,False
+Spice Point,Pune,Kothrud,Biryani,Casual Dining,500,2.7,369,False,False
+Desi Express,Ahmedabad,CG Road,Bakery,Fine Dining,1000,3.0,188,False,False
+The Hub,Pune,Aundh,Bakery,Bar,400,3.5,66,True,True
+Green Bites,Kolkata,Alipore,Cafe,Cafe,1000,3.5,70,False,False
+The Hub,Jaipur,Mansarovar,Fast Food,Bakery,1500,4.2,27,True,True
+Masala Kitchen,Chennai,Velachery,Italian,Food Truck,700,4.5,144,False,True
+Royal Express,Chennai,Velachery,Bakery,Bakery,200,4.5,42,True,False
+Masala Garden,Surat,Citylight,Cafe,Casual Dining,800,2.7,359,True,True
+Desi Point,Jaipur,Mansarovar,Continental,Fine Dining,600,3.2,299,True,False
+Royal House,Bangalore,JP Nagar,Cafe,Bar,1000,3.0,1347,False,True
+Masala Corner,Surat,Athwa,Italian,Bakery,800,3.3,201,True,True
+Green Express,Delhi,Connaught Place,South Indian,Casual Dining,700,3.2,219,True,False
+City Grill,Pune,Viman Nagar,Bakery,Bar,1200,4.0,28,False,False
+Masala Corner,Ahmedabad,Prahlad Nagar,Bakery,Bar,800,4.0,165,False,False
+Spice Point,Bangalore,JP Nagar,Thai,Cafe,800,3.7,31,False,False
+Masala Diner,Jaipur,Mansarovar,South Indian,Fine Dining,800,3.6,72,True,True
+Classic Grill,Pune,Koregaon Park,South Indian,Bar,200,3.5,27,True,False
+Golden Grill,Jaipur,Malviya Nagar,Chinese,Quick Bites,600,3.5,122,True,False
+Golden Grill,Mumbai,Andheri,Chinese,Cafe,1200,4.7,711,True,True
+Urban Bites,Bangalore,Koramangala,Cafe,Delivery Only,150,4.1,297,True,False
+City Express,Kolkata,Behala,Mughlai,Food Truck,1200,3.5,545,True,False
+Fresh Palace,Surat,Athwa,Chinese,Cafe,1000,3.6,166,False,False
+Classic Corner,Bangalore,HSR Layout,Cafe,Bakery,200,4.0,144,False,False
+Fresh Point,Hyderabad,Hitech City,Pizza,Bakery,1000,3.0,262,True,False
+Golden Hub,Delhi,Vasant Kunj,Chinese,Casual Dining,1200,3.8,254,False,False
+Classic Kitchen,Delhi,Saket,Bakery,Quick Bites,400,4.1,194,False,False
+Desi Hub,Jaipur,C-Scheme,Italian,Delivery Only,1000,4.0,128,True,True
+Fresh Bites,Mumbai,Powai,Fast Food,Fine Dining,400,3.2,37,False,False
+The House,Surat,Athwa,Biryani,Bar,1200,3.3,145,True,False
+Golden Bites,Bangalore,Koramangala,Pizza,Casual Dining,1000,2.5,280,True,False
+Golden Bites,Delhi,Hauz Khas,Thai,Cafe,500,4.1,64,True,True
+Spice Kitchen,Chennai,Egmore,Pizza,Cafe,150,4.9,221,False,False
+City House,Mumbai,Juhu,Fast Food,Bar,200,3.1,174,True,True
+Classic Cafe,Kolkata,Ballygunge,South Indian,Casual Dining,400,4.4,310,True,False
+Urban Express,Jaipur,Mansarovar,Thai,Bar,200,4.9,87,True,True
+Green Kitchen,Kolkata,New Town,South Indian,Delivery Only,150,3.4,213,True,False
+Spice Grill,Jaipur,Mansarovar,Continental,Quick Bites,400,3.6,254,False,False
+Spice House,Kolkata,Alipore,Mughlai,Quick Bites,1500,3.9,248,False,True
+The Express,Bangalore,JP Nagar,Italian,Bar,1000,4.0,631,True,True
+Golden Garden,Chennai,Velachery,Bakery,Cafe,150,3.9,59,True,False
+The Diner,Kolkata,Behala,Biryani,Fine Dining,1200,3.5,494,False,False
+Masala Bites,Jaipur,C-Scheme,Continental,Quick Bites,500,4.1,884,True,False
+Urban Palace,Jaipur,Vaishali Nagar,Fast Food,Bar,400,3.5,68,False,False
+Urban House,Chennai,T Nagar,Cafe,Delivery Only,500,3.9,218,True,False
+Desi Kitchen,Ahmedabad,Bodakdev,Continental,Bakery,150,3.7,617,False,True
+Star Point,Ahmedabad,CG Road,North Indian,Casual Dining,1500,2.6,120,True,False
+Star Kitchen,Ahmedabad,CG Road,Pizza,Quick Bites,1500,4.5,88,False,True
+Urban Corner,Ahmedabad,Prahlad Nagar,Bakery,Quick Bites,600,3.3,234,True,False
+The Cafe,Mumbai,Worli,South Indian,Delivery Only,600,4.5,223,True,False
+Desi Grill,Mumbai,Worli,Fast Food,Bakery,400,4.3,1204,True,False
+Fresh Point,Hyderabad,Ameerpet,Italian,Delivery Only,600,3.8,177,True,False
+Royal Grill,Surat,Citylight,Italian,Casual Dining,400,4.0,275,False,False
+Masala Garden,Jaipur,Jagatpura,Mughlai,Cafe,1000,4.1,957,True,False
+Masala Bites,Surat,Vesu,Continental,Cafe,200,3.6,597,False,True
+Green Palace,Chennai,Anna Nagar,Continental,Fine Dining,1000,3.6,193,False,False
+The Corner,Jaipur,Jagatpura,Continental,Food Truck,1500,4.1,315,False,False
+Desi Hub,Mumbai,Colaba,Biryani,Bar,700,1.9,802,True,True
+City Hub,Ahmedabad,Vastrapur,Biryani,Casual Dining,400,3.7,369,True,False
+Classic Kitchen,Pune,Hinjewadi,North Indian,Bar,400,3.5,404,True,True
+Spice House,Hyderabad,Hitech City,Cafe,Bar,200,3.2,126,True,True
+The Garden,Delhi,Vasant Kunj,Bakery,Quick Bites,150,3.9,153,True,False
+Urban Kitchen,Pune,Aundh,Fast Food,Fine Dining,200,3.3,90,True,True
+Royal Palace,Jaipur,Malviya Nagar,Italian,Quick Bites,1200,4.2,967,False,False
+Urban Point,Surat,Adajan,South Indian,Quick Bites,150,4.3,124,True,False
+Desi Corner,Bangalore,Koramangala,North Indian,Delivery Only,150,4.0,24,True,False
+City Corner,Delhi,Connaught Place,Bakery,Casual Dining,1000,4.1,424,True,False
+The Express,Surat,Athwa,Pizza,Fine Dining,1200,4.0,66,False,False
+The Express,Ahmedabad,Bodakdev,Pizza,Quick Bites,600,4.2,342,False,False
+Classic Point,Pune,Koregaon Park,Continental,Fine Dining,200,4.2,455,True,True
+Urban Corner,Surat,Athwa,Italian,Cafe,1500,3.9,47,False,False
+The Diner,Surat,Pal,Mughlai,Cafe,400,4.3,220,True,True
+Spice Diner,Surat,Athwa,Pizza,Bakery,500,3.6,176,False,False
+Star Garden,Chennai,Egmore,Continental,Bakery,500,3.3,40,True,True
+City House,Bangalore,Indiranagar,North Indian,Fine Dining,1000,3.2,515,False,True
+Desi Express,Hyderabad,Ameerpet,Bakery,Fine Dining,200,3.5,905,True,True
+Classic Grill,Ahmedabad,Vastrapur,Continental,Bakery,1200,2.6,43,False,False
+Green Kitchen,Pune,Hinjewadi,Chinese,Quick Bites,800,3.8,228,True,False
+Green Express,Hyderabad,Ameerpet,Cafe,Fine Dining,800,4.1,35,False,True
+The House,Pune,Koregaon Park,Cafe,Bar,400,4.3,42,True,True
+Golden Express,Delhi,Hauz Khas,Biryani,Casual Dining,1000,2.7,99,True,True
+Golden Diner,Surat,Vesu,Biryani,Casual Dining,150,3.2,118,True,True
+Spice Cafe,Chennai,Anna Nagar,Cafe,Cafe,600,4.2,136,False,True
+City Palace,Bangalore,Koramangala,Fast Food,Quick Bites,150,3.6,214,False,True
+Urban Palace,Pune,Baner,Italian,Food Truck,800,4.1,1178,True,False
+Spice Cafe,Jaipur,C-Scheme,Continental,Bar,200,3.0,297,True,True
+Desi Cafe,Jaipur,MI Road,Pizza,Bakery,600,4.5,59,False,False
+Urban Cafe,Surat,Adajan,Continental,Fine Dining,1000,2.9,678,True,True
+Fresh Palace,Chennai,Nungambakkam,Chinese,Delivery Only,400,1.9,284,False,True
+Fresh Hub,Delhi,Karol Bagh,Chinese,Bar,1500,3.8,314,False,False
+Masala Express,Bangalore,HSR Layout,Biryani,Bakery,1000,3.8,103,False,False
+The Cafe,Chennai,T Nagar,Continental,Bar,1500,3.4,395,False,False
+City Corner,Hyderabad,Madhapur,Mughlai,Fine Dining,700,4.0,261,True,False
+Royal Grill,Bangalore,HSR Layout,Biryani,Food Truck,1000,4.0,240,True,True
+Star Garden,Jaipur,Vaishali Nagar,Biryani,Fine Dining,1200,3.9,114,True,False
+Fresh House,Kolkata,New Town,Mughlai,Delivery Only,700,3.4,225,True,False
+Desi Bites,Kolkata,New Town,North Indian,Cafe,800,3.3,317,True,False
+Royal Bites,Delhi,Lajpat Nagar,Fast Food,Quick Bites,500,3.5,36,True,True
+Urban Grill,Mumbai,Juhu,Thai,Fine Dining,600,3.2,20,True,False
+Golden Grill,Chennai,Velachery,Italian,Cafe,1000,4.4,234,True,True
+Spice Corner,Kolkata,Salt Lake,Pizza,Casual Dining,800,3.5,568,False,False
+Classic Hub,Hyderabad,Gachibowli,Cafe,Fine Dining,800,3.8,21,True,False
+Masala Corner,Ahmedabad,Prahlad Nagar,Biryani,Quick Bites,600,4.2,134,True,False
+Spice Grill,Ahmedabad,CG Road,Mughlai,Casual Dining,600,3.2,52,True,False
+City Palace,Mumbai,Colaba,Mughlai,Bakery,600,2.9,574,True,False
+The Diner,Jaipur,C-Scheme,Fast Food,Bakery,1200,3.2,132,True,False
+Royal Hub,Pune,Kothrud,Continental,Bar,700,3.9,190,True,False
+Desi Grill,Hyderabad,Banjara Hills,Mughlai,Quick Bites,600,3.8,742,False,False
+Fresh Kitchen,Bangalore,Indiranagar,South Indian,Cafe,150,3.9,48,False,False
+Golden Palace,Hyderabad,Madhapur,South Indian,Bar,500,3.6,368,True,True
+Spice House,Delhi,Karol Bagh,Mughlai,Casual Dining,600,2.2,320,False,True
+Fresh Point,Kolkata,Park Street,Chinese,Quick Bites,300,3.6,385,False,False
+Masala Palace,Kolkata,Ballygunge,Italian,Cafe,400,4.3,1034,True,False
+Masala Palace,Bangalore,HSR Layout,Continental,Food Truck,1200,4.4,449,True,False
+City Garden,Chennai,T Nagar,Italian,Casual Dining,300,3.8,126,True,True
+The Point,Jaipur,MI Road,Biryani,Delivery Only,800,3.8,53,True,False
+Golden Corner,Chennai,Nungambakkam,Bakery,Delivery Only,600,4.1,34,False,False
+City Express,Bangalore,HSR Layout,Pizza,Fine Dining,300,4.4,153,False,False
+Green Diner,Bangalore,Whitefield,Cafe,Quick Bites,700,3.7,190,False,True
+Star Bites,Jaipur,Vaishali Nagar,Fast Food,Quick Bites,400,4.1,203,True,False
+Golden Cafe,Delhi,Saket,South Indian,Bakery,700,3.4,158,True,True
+Desi Point,Mumbai,Colaba,Mughlai,Casual Dining,200,3.0,36,False,False
+The Grill,Kolkata,Park Street,Biryani,Bar,400,3.4,538,True,True
+Royal Hub,Bangalore,Jayanagar,Biryani,Delivery Only,800,4.6,589,True,True
+Spice Diner,Hyderabad,Banjara Hills,Cafe,Delivery Only,300,4.1,211,True,False
+Masala Corner,Surat,Vesu,South Indian,Cafe,500,3.0,656,True,False
+Fresh House,Delhi,Hauz Khas,Bakery,Casual Dining,1500,4.1,300,True,True
+Fresh Point,Hyderabad,Banjara Hills,Cafe,Casual Dining,1500,3.1,124,False,True
+Fresh Kitchen,Jaipur,Mansarovar,Bakery,Quick Bites,700,3.9,422,False,False
+Green Cafe,Mumbai,Bandra,North Indian,Bar,400,3.2,133,True,False
+Desi Palace,Mumbai,Bandra,Pizza,Casual Dining,150,3.0,394,True,True
+Star Bites,Hyderabad,Hitech City,South Indian,Cafe,300,4.7,86,True,False
+City Corner,Pune,Koregaon Park,Thai,Fine Dining,1200,3.5,157,True,False
+The Corner,Hyderabad,Ameerpet,Italian,Quick Bites,600,4.1,37,True,True
+Royal Palace,Pune,Aundh,North Indian,Bar,400,3.7,113,True,True
+Golden Garden,Surat,Athwa,Biryani,Casual Dining,200,3.1,561,True,False
+Urban Palace,Delhi,Vasant Kunj,Cafe,Cafe,500,3.6,223,True,False
+Masala House,Kolkata,Behala,Bakery,Cafe,600,3.1,175,True,False
